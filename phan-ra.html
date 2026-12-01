@@ -19,7 +19,7 @@
 <div class="side-label">Tài liệu</div>
 <nav class="doc-nav">
 <a href="index.html">Mục lục tổng</a>
-<div class="nav-group">Thiết kế &amp; phân tích</div><a href="conceive.html">Conceive</a><a href="ho-so-thiet-ke.html">Hồ sơ phân tích &amp; thiết kế</a><a href="prompt-uml.html">Prompt UML (72 prompt)</a><a href="phan-ra.html" class="active">Phân rã</a><a href="luong-hoat-dong.html">Luồng hoạt động</a><div class="nav-group">Kiểm thử</div><a href="kich-ban-kiem-thu.html">Kịch bản kiểm thử</a><div class="nav-group">Dữ liệu</div><a href="du-lieu-sql.html">SQL reset CSDL</a><div class="nav-group">Tiến độ</div><a href="tien-do.html">Tiến độ</a><a href="phan-cong.html">Phân công</a>
+<div class="nav-group">Thiết kế &amp; phân tích</div><a href="conceive.html">Conceive</a><a href="ho-so-thiet-ke.html">Hồ sơ phân tích &amp; thiết kế</a><a href="prompt-uml.html">Prompt UML (74 prompt)</a><a href="phan-ra.html" class="active">Phân rã</a><a href="luong-hoat-dong.html">Luồng hoạt động</a><div class="nav-group">Kiểm thử</div><a href="kich-ban-kiem-thu.html">Kịch bản kiểm thử</a><div class="nav-group">Dữ liệu</div><a href="du-lieu-sql.html">SQL reset CSDL</a><div class="nav-group">Tiến độ</div><a href="tien-do.html">Tiến độ</a><a href="phan-cong.html">Phân công</a>
 </nav>
 <div class="side-label">Trong trang này</div>
 <nav class="toc">
@@ -36,7 +36,7 @@
 <div class="backdrop" id="backdrop"></div>
 <main class="content">
 <h1>Tài liệu phân rã hệ thống</h1>
-<p class="meta">Đồ án Website Quản lý Thư viện Đại học &middot; Cập nhật lần cuối: 27/11/2026</p>
+<p class="meta">Đồ án Website Quản lý Thư viện Đại học &middot; Cập nhật lần cuối: 01/12/2026</p>
 <h1>TÀI LIỆU PHÂN RÃ — Web Quản Lý Thư Viện Đại học</h1>
 <p>Tài liệu này giải thích hệ thống được chia nhỏ ra sao, để đọc Hồ sơ phân tích
 &amp; thiết kế mà không bị lạc. Hồ sơ đặc tả chi tiết từng chức năng; tài liệu
@@ -56,9 +56,11 @@ từ 69 lên 72. Các prompt khác giữ nguyên số.</p>
   Activity, Sequence, Class) = 56 sơ đồ; UC02 tách Activity thành 4 luồng
   nên có 7 sơ đồ (Use Case, Activity ×4, Sequence, Class); riêng UC13 tách
   2 mục con nên có 7 sơ đồ (UC13a: Use Case, Activity, Sequence; UC13b:
-  Use Case, Activity, Sequence; Class dùng chung) = 70 sơ đồ.</li>
+  Use Case, Activity, Sequence; Class dùng chung); UC16 tách 2 luồng
+  tìm kiếm (thanh tìm kiếm, trợ lý thủ thư số) nên có 6 sơ đồ
+  (Use Case, Activity ×2, Sequence ×2, Class) = 72 sơ đồ.</li>
 <li><strong>1 sơ đồ ERD toàn hệ thống:</strong> Prompt 51.</li>
-<li>Tổng cộng: 1 + 70 + 1 = <strong>72 prompt</strong>.</li>
+<li>Tổng cộng: 1 + 72 + 1 = <strong>74 prompt</strong>.</li>
 </ul>
 <h3 id="cac-uc-da-gop-dung-tim-so-do-rieng-cua-3-uc-nay">Các UC đã gộp — đừng tìm sơ đồ riêng của 3 UC này</h3>
 <ul>
@@ -73,7 +75,8 @@ từ 69 lên 72. Các prompt khác giữ nguyên số.</p>
 nhưng 3 dòng UC12/14/15 phải đọc kèm nhãn "(gộp)". UC13 tách 2 mục con
 (UC13a Quản lý thông báo, UC13b Xem thông báo) nhưng vẫn tính là 1 UC,
 7 sơ đồ (không phải 2 UC mới); UC02 tách Activity thành 4 luồng
-(Thêm/Sửa/Xóa/Tìm kiếm) nhưng vẫn tính là 1 UC, 7 sơ đồ. Tổng 72 prompt.</p>
+(Thêm/Sửa/Xóa/Tìm kiếm) nhưng vẫn tính là 1 UC, 7 sơ đồ; UC16 tách 2 luồng
+tìm kiếm nhưng vẫn tính là 1 UC, 6 sơ đồ. Tổng 74 prompt.</p>
 <h3 id="cach-1-uc-phan-ra-thanh-4-so-do">Cách 1 UC phân rã thành 4 sơ đồ</h3>
 <p>Ngoại lệ: UC13 tách 2 mục con nên có 7 sơ đồ (UC13a và UC13b mỗi bên
 Use Case, Activity, Sequence, Class dùng chung); UC02 tách Activity thành
@@ -194,7 +197,7 @@ Sequence → Class.</p>
 <td>UC16</td>
 <td>Tìm sách bằng AI theo mô tả</td>
 <td>Tuấn Anh</td>
-<td>UC16-A, B, C, D</td>
+<td>UC16-A, B, B2, C, C2, D</td>
 <td>books (chỉ đọc)</td>
 </tr>
 <tr>
@@ -303,7 +306,7 @@ Sequence → Class.</p>
   Đừng đánh lại số UC chỉ để số thứ tự trông liền mạch.</li>
 </ul>
 <div class="prevnext">
-<a class="pn prev" href="prompt-uml.html"><span>Trang trước</span><strong>Prompt UML (72 prompt)</strong></a>
+<a class="pn prev" href="prompt-uml.html"><span>Trang trước</span><strong>Prompt UML (74 prompt)</strong></a>
 <a class="pn next" href="luong-hoat-dong.html"><span>Trang sau</span><strong>Luồng hoạt động</strong></a>
 </div>
 <footer>Web tài liệu của đồ án CDIO 4 — nội dung luôn là bản mới nhất. Tài liệu của khoa (bài giảng CS353, SAD UML 2015, Systems Analysis &amp; Design UML 5th) là tài liệu nội bộ/bản quyền nên không đăng tại đây.</footer>

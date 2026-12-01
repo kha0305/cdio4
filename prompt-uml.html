@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Prompt UML — 72 prompt cho Visual Paradigm — Tài liệu CDIO 4</title>
+<title>Prompt UML — 74 prompt cho Visual Paradigm — Tài liệu CDIO 4</title>
 <meta name="description" content="Tài liệu đồ án CDIO 4 — Website Quản lý Thư viện Đại học: conceive, phân tích thiết kế, prompt UML, kiểm thử, SQL.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>B</text></svg>">
 <link rel="stylesheet" href="style.css?v=9">
@@ -19,7 +19,7 @@
 <div class="side-label">Tài liệu</div>
 <nav class="doc-nav">
 <a href="index.html">Mục lục tổng</a>
-<div class="nav-group">Thiết kế &amp; phân tích</div><a href="conceive.html">Conceive</a><a href="ho-so-thiet-ke.html">Hồ sơ phân tích &amp; thiết kế</a><a href="prompt-uml.html" class="active">Prompt UML (72 prompt)</a><a href="phan-ra.html">Phân rã</a><a href="luong-hoat-dong.html">Luồng hoạt động</a><div class="nav-group">Kiểm thử</div><a href="kich-ban-kiem-thu.html">Kịch bản kiểm thử</a><div class="nav-group">Dữ liệu</div><a href="du-lieu-sql.html">SQL reset CSDL</a><div class="nav-group">Tiến độ</div><a href="tien-do.html">Tiến độ</a><a href="phan-cong.html">Phân công</a>
+<div class="nav-group">Thiết kế &amp; phân tích</div><a href="conceive.html">Conceive</a><a href="ho-so-thiet-ke.html">Hồ sơ phân tích &amp; thiết kế</a><a href="prompt-uml.html" class="active">Prompt UML (74 prompt)</a><a href="phan-ra.html">Phân rã</a><a href="luong-hoat-dong.html">Luồng hoạt động</a><div class="nav-group">Kiểm thử</div><a href="kich-ban-kiem-thu.html">Kịch bản kiểm thử</a><div class="nav-group">Dữ liệu</div><a href="du-lieu-sql.html">SQL reset CSDL</a><div class="nav-group">Tiến độ</div><a href="tien-do.html">Tiến độ</a><a href="phan-cong.html">Phân công</a>
 </nav>
 <div class="side-label">Trong trang này</div>
 <nav class="toc">
@@ -98,10 +98,12 @@
 <a href="#prompt-uc13-analysis-class" class="toc-prompt">Prompt UC13 — Sơ đồ Class: Hệ thống thông báo</a>
 <a href="#uc14-xuat-bao-cao-excel-in-pdf-gop-vao-uc07" class="toc-group">UC14 — Xuất báo cáo Excel / In PDF (gộp vào UC07)</a>
 <a href="#uc15-quan-ly-sach-mo-rong-gop-vao-uc02" class="toc-group">UC15 — Quản lý sách mở rộng (gộp vào UC02)</a>
-<a href="#uc16-tim-sach-bang-ai-theo-mo-ta-4-prompt" class="toc-group">UC16 — Tìm sách bằng AI theo mô tả (4 prompt)</a>
+<a href="#uc16-tim-sach-bang-ai-theo-mo-ta-6-prompt" class="toc-group">UC16 — Tìm sách bằng AI theo mô tả (6 prompt)</a>
 <a href="#prompt-uc16-a-use-case-diagram-bo-sung" class="toc-prompt">Prompt UC16-A — Sơ đồ Use Case (bổ sung): Tìm sách bằng AI theo mô tả</a>
-<a href="#prompt-uc16-b-activity-diagram-uc16" class="toc-prompt">Prompt UC16-B — Sơ đồ Activity: Tìm sách bằng AI theo mô tả</a>
-<a href="#prompt-uc16-c-sequence-diagram-uc16" class="toc-prompt">Prompt UC16-C — Sơ đồ Sequence: Tìm sách bằng AI theo mô tả</a>
+<a href="#prompt-uc16-b-activity-diagram-uc16" class="toc-prompt">Prompt UC16-B — Sơ đồ Activity: Tìm sách bằng AI theo mô tả (luồng Thanh tìm kiếm)</a>
+<a href="#prompt-uc16-b2-activity-diagram-uc16-tro-ly" class="toc-prompt">Prompt UC16-B2 — Sơ đồ Activity: Tìm sách bằng AI theo mô tả (luồng Trợ lý Thủ thư Số)</a>
+<a href="#prompt-uc16-c-sequence-diagram-uc16" class="toc-prompt">Prompt UC16-C — Sơ đồ Sequence: Tìm sách bằng AI theo mô tả (luồng Thanh tìm kiếm)</a>
+<a href="#prompt-uc16-c2-sequence-diagram-uc16-tro-ly" class="toc-prompt">Prompt UC16-C2 — Sơ đồ Sequence: Tìm sách bằng AI theo mô tả (luồng Trợ lý Thủ thư Số)</a>
 <a href="#prompt-uc16-d-analysis-class-uc16" class="toc-prompt">Prompt UC16-D — Sơ đồ Class: Tìm sách bằng AI theo mô tả</a>
 <a href="#uc17-nhac-han-qua-email-4-prompt" class="toc-group">UC17 — Nhắc hạn qua email (4 prompt)</a>
 <a href="#prompt-uc17-a-use-case-diagram-bo-sung" class="toc-prompt">Prompt UC17-A — Sơ đồ Use Case (bổ sung): Nhắc hạn qua email</a>
@@ -124,10 +126,10 @@
 </aside>
 <div class="backdrop" id="backdrop"></div>
 <main class="content">
-<h1>Prompt UML — 72 prompt cho Visual Paradigm</h1>
-<p class="meta">Đồ án Website Quản lý Thư viện Đại học &middot; Cập nhật lần cuối: 27/11/2026</p>
+<h1>Prompt UML — 74 prompt cho Visual Paradigm</h1>
+<p class="meta">Đồ án Website Quản lý Thư viện Đại học &middot; Cập nhật lần cuối: 01/12/2026</p>
 <h1>UML PROMPT SET — University Library Management Web App</h1>
-<p>72 prompts; each prompt generates exactly 1 diagram in Visual Paradigm AI.
+<p>74 prompts; each prompt generates exactly 1 diagram in Visual Paradigm AI.
 Select the diagram type stated in the prompt title before pasting.</p>
 <h2 id="mandatory-drawing-conventions-apply-to-every-prompt">MANDATORY DRAWING CONVENTIONS (apply to every prompt)</h2>
 <h3 id="sequence-diagram-exactly-5-lifelines">Sequence diagram — exactly 5 lifelines</h3>
@@ -3048,12 +3050,12 @@ User &quot;1&quot; -- &quot;*&quot; Notification
 @enduml
 </code></pre>
 <hr />
-<h2 id="uc14-xuat-bao-cao-excel-in-pdf-gop-vao-uc07">UC14 — Xuất báo cáo Excel / In PDF (gộp vào UC07)</h2><p>Không có prompt riêng; xem các prompt của UC07.</p><h2 id="uc15-quan-ly-sach-mo-rong-gop-vao-uc02">UC15 — Quản lý sách mở rộng (gộp vào UC02)</h2><p>Không có prompt riêng; xem các prompt của UC02.</p><h2 id="uc16-tim-sach-bang-ai-theo-mo-ta-4-prompt">UC16 — Tìm sách bằng AI theo mô tả (4 prompt)</h2><p>Các prompt của UC16, giữ nguyên thứ tự Use Case → Activity → Sequence → Class.</p><h2 id="prompt-uc16-a-use-case-diagram-bo-sung">Prompt UC16-A — Sơ đồ Use Case (bổ sung): Tìm sách bằng AI theo mô tả</h2>
+<h2 id="uc14-xuat-bao-cao-excel-in-pdf-gop-vao-uc07">UC14 — Xuất báo cáo Excel / In PDF (gộp vào UC07)</h2><p>Không có prompt riêng; xem các prompt của UC07.</p><h2 id="uc15-quan-ly-sach-mo-rong-gop-vao-uc02">UC15 — Quản lý sách mở rộng (gộp vào UC02)</h2><p>Không có prompt riêng; xem các prompt của UC02.</p><h2 id="uc16-tim-sach-bang-ai-theo-mo-ta-6-prompt">UC16 — Tìm sách bằng AI theo mô tả (6 prompt)</h2><p>Các prompt của UC16, giữ nguyên thứ tự Use Case → Activity → Sequence → Class.</p><h2 id="prompt-uc16-a-use-case-diagram-bo-sung">Prompt UC16-A — Sơ đồ Use Case (bổ sung): Tìm sách bằng AI theo mô tả</h2>
 <pre><code>Add one use case to the existing use case diagram of the &quot;University Library&quot; system:
 - Use case &quot;UC16 AI book search by description&quot; inside the system boundary.
-- Actors: Reader and Guest (a generalization of Reader without login) both connect to UC16.
-- UC16 includes &quot;Validate description (3-600 chars) + rate limit 10 req/60s per IP&quot;.
-- UC16 has an extend relationship: &quot;Keyword fallback search&quot; extends UC16 (used when the AI service is unavailable or no API key is configured).
+- Actors: Reader and Guest both connect to UC16.
+- UC16 includes &quot;Xem chi tiết sách&quot; (view the detail of a book chosen from the results).
+- Show the external actor &quot;GEMINI API&quot; outside the boundary, connected to UC16.
 Keep all existing actors and use cases unchanged.
 </code></pre>
 <p>PlantUML:</p>
@@ -3061,109 +3063,196 @@ Keep all existing actors and use cases unchanged.
 left to right direction
 actor &quot;Độc giả&quot; as Reader
 actor &quot;Khách&quot; as Guest
+actor &quot;GEMINI API&quot; as Gemini
 rectangle &quot;Thư viện Đại học&quot; {
   usecase &quot;UC16 AI book search by description&quot; as UC16
-  usecase &quot;Validate description (3-600 chars) + rate limit 10 req/60s per IP&quot; as Validate
-  usecase &quot;Keyword fallback search&quot; as Fallback
+  usecase &quot;Xem chi tiết sách&quot; as Detail
 }
 Reader --&gt; UC16
 Guest --&gt; UC16
-UC16 .&gt; Validate : &lt;&lt;include&gt;&gt;
-Fallback .&gt; UC16 : &lt;&lt;extend&gt;&gt;
+UC16 .&gt; Detail : &lt;&lt;include&gt;&gt;
+Gemini --&gt; UC16
 @enduml
 </code></pre>
-<h2 id="prompt-uc16-b-activity-diagram-uc16">Prompt UC16-B — Sơ đồ Activity: Tìm sách bằng AI theo mô tả</h2>
-<pre><code>Draw an activity diagram for use case &quot;UC16 AI book search by description&quot;:
-Start -&gt; User selects &quot;Search by description (AI)&quot; mode on the landing page -&gt; Enter content description -&gt; Click &quot;Search with AI&quot; -&gt; System validates length (3-600 chars) [invalid -&gt; show error, back to Enter] -&gt; System checks rate limit [exceeded -&gt; show 429 message, end] -&gt; Load distinct titles catalog -&gt; Decision: Gemini API key configured and service responds within 15s? [yes -&gt; Send catalog + description to Gemini -&gt; Parse JSON result -&gt; Filter out ids not in catalog -&gt; Rank by score desc, max 8] [no/error -&gt; Keyword fallback scoring (diacritics-free tokens, weights title 3 / author 2 / category 2)] -&gt; Decision: any result? [yes -&gt; Display book grid with match % badge and reason] [no -&gt; Display empty state suggesting a clearer description] -&gt; End.
+<h2 id="prompt-uc16-b-activity-diagram-uc16">Prompt UC16-B — Sơ đồ Activity: Tìm sách bằng AI theo mô tả (luồng Thanh tìm kiếm)</h2>
+<pre><code>Draw an activity diagram for use case &quot;UC16 AI book search by description&quot; — search-bar flow:
+Start -&gt; Homepage shows the AI search bar by default -&gt; User enters a description -&gt; Clicks &quot;Tìm bằng AI&quot; -&gt; System checks the rate limit (10 req/60s) [exceeded -&gt; show 429 message, count the failure, end] -&gt; Send the description to Gemini API -&gt; Validate the returned books against the database (keep only real books) -&gt; Decision: any matching book? [yes -&gt; Show the book list with &quot;Khớp X%&quot; badges, sorted by score desc, max 8; the user may click a book to view its detail] [no -&gt; Increase the consecutive-empty counter and show the empty list] -&gt; Decision: quota exhausted (429) or 21 consecutive empty searches? [yes -&gt; Unlock manual search (by title/author): show the manual search bar and its results] [no -&gt; Keep viewing the list] -&gt; End.
 </code></pre>
 <p>PlantUML:</p>
-<pre><code class="language-plantuml">@startuml UC16_Activity
-|Actor|
+<pre><code class="language-plantuml">@startuml UC16_Activity_SearchBar
+|Giao diện|
 start
-:Người dùng chọn chế độ Tìm theo mô tả (AI) trên trang chủ;
-repeat
-  :Nhập mô tả nội dung;
-  :Bấm Tìm bằng AI;
-  |Hệ thống|
-  :Kiểm tra độ dài mô tả (3-600 ký tự);
-  if (Độ dài hợp lệ?) then (không)
-    |Giao diện|
-    :Hiển thị lỗi;
-  endif
-repeat while (Độ dài hợp lệ?) is (không)
+:Hiển thị sẵn thanh tìm kiếm AI (mặc định);
+:Nhập mô tả sách;
+:Bấm &quot;Tìm bằng AI&quot;;
 |Hệ thống|
-:Kiểm tra giới hạn tần suất;
-if (Vượt giới hạn?) then (có)
+:Kiểm tra giới hạn 10 lần/60 giây;
+if (Trong giới hạn quota?) then (không)
   |Giao diện|
   :Hiển thị thông báo 429;
+  |Hệ thống|
+  :Ghi nhận phản hồi 429 (hết quota);
   stop
-else (không)
 endif
+:Gửi mô tả cho GEMINI API;
 |CSDL|
-:Tải danh mục các tiêu đề khác nhau;
+:Tra CSDL để xác thực sách có thật;
 |Hệ thống|
-if (Đã cấu hình key Gemini và dịch vụ phản hồi trong 15 giây?) then (có)
-  :Gửi catalog và mô tả tới Gemini;
-  :Phân tích kết quả JSON;
-  :Lọc bỏ id không có trong catalog;
-  :Xếp hạng theo điểm giảm dần, tối đa 8;
-else (không hoặc lỗi)
-  :Chấm điểm từ khóa dự phòng (token bỏ dấu, trọng số tiêu đề 3, tác giả 2, thể loại 2);
-endif
-if (Có kết quả?) then (có)
+if (Có sách khớp?) then (có)
   |Giao diện|
-  :Hiển thị lưới sách kèm huy hiệu phần trăm khớp và lý do;
+  :Hiển thị danh sách sách kèm &quot;Khớp X%&quot;;
+  :Bấm vào một cuốn sách;
+  :Hiển thị trang chi tiết sách;
+else (không)
+  |Hệ thống|
+  :Tăng bộ đếm tìm trống liên tiếp;
+  |Giao diện|
+  :Hiển thị danh sách trống;
+endif
+|Hệ thống|
+if (Tìm trống 21 lần liên tiếp hoặc hết quota?) then (có)
+  :Mở tìm kiếm thủ công (theo tên/tác giả);
+  |Giao diện|
+  :Hiển thị thanh tìm kiếm thủ công;
+  :Hiển thị kết quả tìm kiếm thủ công;
 else (không)
   |Giao diện|
-  :Hiển thị trạng thái trống gợi ý mô tả rõ hơn;
+  :Tiếp tục xem danh sách;
 endif
 stop
 @enduml
 </code></pre>
-<h2 id="prompt-uc16-c-sequence-diagram-uc16">Prompt UC16-C — Sơ đồ Sequence: Tìm sách bằng AI theo mô tả</h2>
-<pre><code>Draw a sequence diagram for use case &quot;UC16 AI book search by description&quot; with objects:
-Guest (actor), LandingPage (boundary), PublicController (control), AiBookSearchService (control), BookRepository (control), GeminiAPI (external actor), MySQL (database).
-Flow:
-1. Guest -&gt; LandingPage: enter description, click Search with AI
-2. LandingPage -&gt; PublicController: POST /api/public/books/ai-search {description}
-3. PublicController: validate length + rate limit
-4. PublicController -&gt; AiBookSearchService: search(description)
-5. AiBookSearchService -&gt; BookRepository: listDistinctTitles()
-6. BookRepository -&gt; MySQL: SELECT representative rows GROUP BY title, author
-7. alt [AI available]: AiBookSearchService -&gt; GeminiAPI: generateContent(catalog + description); GeminiAPI --&gt; AiBookSearchService: JSON [{id, score, reason}]; AiBookSearchService: keep only ids existing in catalog, sort by score, max 8
-8. alt [AI error / no key]: AiBookSearchService: keyword fallback scoring over title/author/category
-9. AiBookSearchService --&gt; PublicController: {mode, results}
-10. PublicController --&gt; LandingPage: 200 JSON with public book DTOs + aiScore + aiReason (never expose qrCode)
-11. LandingPage --&gt; Guest: book grid with match % and reason
+<h2 id="prompt-uc16-b2-activity-diagram-uc16-tro-ly">Prompt UC16-B2 — Sơ đồ Activity: Tìm sách bằng AI theo mô tả (luồng Trợ lý Thủ thư Số)</h2>
+<pre><code>Draw an activity diagram for use case &quot;UC16 AI book search by description&quot; — librarian-assistant chat flow:
+Start -&gt; User opens the chat frame -&gt; Decision: first time opening? [yes -&gt; Show the initial greeting] -&gt; User sends a message (ask about a book / ask about library rules) -&gt; System checks the rate limit (10 req/60s) [exceeded -&gt; Show &quot;please wait and try again later&quot;, keep the empty chat frame, end] -&gt; System analyses the intent and sends the message + book catalog to Gemini API -&gt; Look up matching books in the database -&gt; Decision: message asks about a book and a match exists? [yes -&gt; Show the answer with the matching book list; the user may click a book to view its detail] [asks about a book but no match -&gt; Show the answer reporting no book, without suggesting other books] [greeting / asks about rules -&gt; Show the answer only, without repeating the greeting and without attaching books] -&gt; User may close the chat frame -&gt; End.
 </code></pre>
 <p>PlantUML:</p>
-<pre><code class="language-plantuml">@startuml UC16_Sequence
-actor Guest
-participant LandingPage
-participant PublicController
-participant AiBookSearchService
-participant BookRepository
-actor GeminiAPI
-database MySQL
-Guest -&gt; LandingPage : enter description, click Search with AI
-LandingPage -&gt; PublicController : POST /api/public/books/ai-search {description}
-PublicController -&gt; PublicController : validate length + rate limit
-PublicController -&gt; AiBookSearchService : search(description)
-AiBookSearchService -&gt; BookRepository : listDistinctTitles()
-BookRepository -&gt; MySQL : SELECT representative rows GROUP BY title, author
-alt AI available
-  AiBookSearchService -&gt; GeminiAPI : generateContent(catalog + description)
-  GeminiAPI --&gt; AiBookSearchService : JSON [{id, score, reason}]
-  AiBookSearchService -&gt; AiBookSearchService : keep only ids existing in catalog, sort by score, max 8
-else AI error / no key
-  AiBookSearchService -&gt; AiBookSearchService : keyword fallback scoring over title/author/category
-end
-AiBookSearchService --&gt; PublicController : {mode, results}
-PublicController --&gt; LandingPage : 200 JSON with public book DTOs + aiScore + aiReason (never expose qrCode)
-LandingPage --&gt; Guest : book grid with match % and reason
+<pre><code class="language-plantuml">@startuml UC16_Activity_Assistant
+|Giao diện|
+start
+:Mở khung chat;
+if (Lần đầu mở khung chat?) then (có)
+  :Hiển thị lời chào ban đầu;
+endif
+:Nhập tin nhắn (hỏi sách / hỏi quy định);
+:Gửi tin nhắn;
+|Hệ thống|
+:Kiểm tra giới hạn 10 lần / 60 giây;
+if (Vượt giới hạn?) then (có)
+  |Giao diện|
+  :Thông báo vui lòng chờ và thử lại sau;
+  :Giữ nguyên khung chat trống;
+  stop
+endif
+:Hệ thống tiếp nhận tin nhắn;
+:Gửi tin nhắn kèm danh mục sách cho GEMINI API;
+:Nhận câu trả lời từ GEMINI API;
+|CSDL|
+:Tra CSDL tìm sách khớp;
+|Hệ thống|
+if (Tin nhắn hỏi sách có sách khớp?) then (có)
+  |Giao diện|
+  :Hiển thị câu trả lời kèm danh sách sách khớp;
+  :Bấm vào một sách trong kết quả;
+  :Mở trang chi tiết sách;
+elseif (Tin nhắn hỏi sách nhưng không có sách khớp?) then (không có sách)
+  |Giao diện|
+  :Hiển thị câu trả lời chỉ báo chưa có sách, không gợi ý sách khác;
+else (chào / hỏi quy định)
+  |Giao diện|
+  :Hiển thị câu trả lời chỉ trả lời, không lặp lời chào, không đính kèm sách;
+endif
+:Đóng khung chat;
+stop
 @enduml
 </code></pre>
-<hr />
+<h2 id="prompt-uc16-c-sequence-diagram-uc16">Prompt UC16-C — Sơ đồ Sequence: Tìm sách bằng AI theo mô tả (luồng Thanh tìm kiếm)</h2>
+<pre><code>Draw a sequence diagram for use case &quot;UC16 AI book search by description&quot; — search-bar flow — with objects:
+Guest/Reader (actor), Giao diện (boundary), Form (form), Hệ thống (control), CSDL (database), GEMINI API (external actor).
+Flow:
+1. Guest -&gt; Giao diện: open the homepage
+1.1. Giao diện: show the AI search bar by default
+2. Guest -&gt; Form: enter a description, click &quot;Tìm bằng AI&quot;
+2.1. Form -&gt; Hệ thống: hienThiTimKiemAI()
+2.1.1. Hệ thống: timSachBangAI(moTa)
+2.1.1.1. Hệ thống -&gt; CSDL: listDistinctTitles()
+2.1.1.2. CSDL --&gt; Hệ thống: return the books
+2.1.2. Hệ thống --&gt; Form: return the matching book list
+2.2. Form: update the book list
+2.3. alt [books found]: show the book list with &quot;Khớp X%&quot;
+2.4. alt [no books]: show the empty list
+2.5. alt [quota exhausted (429) or 21 consecutive empty searches]: unlockKeywordSearch() — show the manual search bar (by title/author)
+3. Guest -&gt; Giao diện: click a book to view its detail
+3.1. Giao diện: show the book detail
+</code></pre>
+<p>PlantUML:</p>
+<pre><code class="language-plantuml">@startuml UC16_Sequence_SearchBar
+actor &quot;Độc giả, khách&quot; as Guest
+participant &quot;Giao diện&quot; as Homepage
+participant &quot;Form&quot; as SearchForm
+participant &quot;Hệ thống&quot; as Service
+participant &quot;CSDL&quot; as Repo
+actor &quot;GEMINI API&quot; as Gemini
+Guest -&gt; Homepage : 1: Mở trang chủ
+Homepage -&gt; Homepage : 1.1: Hiển thị sẵn thanh tìm kiếm bằng AI (mặc định)
+Guest -&gt; SearchForm : 2: Nhập mô tả, bấm &quot;Tìm bằng AI&quot;
+SearchForm -&gt; Service : 2.1: hienThiTimKiemAI()
+Service -&gt; Service : 2.1.1: timSachBangAI(moTa)
+Service -&gt; Repo : 2.1.1.1: listDistinctTitles()
+Repo --&gt; Service : 2.1.1.2: Trả về sách
+Service --&gt; SearchForm : 2.1.2: Trả về danh sách sách khớp
+SearchForm -&gt; SearchForm : 2.2: Cập nhật danh sách sách
+alt Có sách
+  SearchForm -&gt; Guest : 2.3: Hiển thị danh sách sách (kèm &quot;Khớp X%&quot;)
+else Không có sách
+  SearchForm -&gt; Guest : 2.4: Hiển thị danh sách trống
+end
+opt Hết quota (429) hoặc tìm trống 21 lần
+  Service -&gt; SearchForm : 2.5: unlockKeywordSearch()
+end
+Guest -&gt; Homepage : 3: Bấm vào sách để xem chi tiết
+Homepage -&gt; Guest : 3.1: Hiển thị chi tiết sách
+@enduml
+</code></pre>
+<h2 id="prompt-uc16-c2-sequence-diagram-uc16-tro-ly">Prompt UC16-C2 — Sơ đồ Sequence: Tìm sách bằng AI theo mô tả (luồng Trợ lý Thủ thư Số)</h2>
+<pre><code>Draw a sequence diagram for use case &quot;UC16 AI book search by description&quot; — librarian-assistant chat flow — with objects:
+Guest/Reader (actor), Giao diện (boundary), Form (form), Hệ thống (control), CSDL (database), GEMINI API (external actor).
+Flow:
+1. Guest -&gt; Giao diện: open the chat frame
+1.1. Giao diện: show the initial greeting (first time only)
+2. Guest -&gt; Form: send a message (ask about a book / ask about library rules)
+2.1. Form -&gt; Hệ thống: hienThiTinNhan()
+2.1.1. Hệ thống: guiTinNhanTroLy(noiDung)
+2.1.1.1. Hệ thống -&gt; CSDL: listDistinctTitles()
+2.1.1.2. CSDL --&gt; Hệ thống: return the books
+2.1.2. Hệ thống --&gt; Form: return the answer (with matching books if any)
+2.2. Form: update the chat frame
+2.3. Form --&gt; Guest: show the answer
+3. Guest -&gt; Giao diện: click a book to view its detail
+3.1. Giao diện: show the book detail
+</code></pre>
+<p>PlantUML:</p>
+<pre><code class="language-plantuml">@startuml UC16_Sequence_Assistant
+actor &quot;Độc giả, khách&quot; as Guest
+participant &quot;Giao diện&quot; as ChatFrame
+participant &quot;Form&quot; as ChatForm
+participant &quot;Hệ thống&quot; as Service
+participant &quot;CSDL&quot; as Repo
+actor &quot;GEMINI API&quot; as Gemini
+Guest -&gt; ChatFrame : 1: Mở khung chat
+ChatFrame -&gt; ChatFrame : 1.1: Hiển thị lời chào ban đầu (chỉ lần đầu mở)
+Guest -&gt; ChatForm : 2: Gửi tin nhắn (hỏi sách, hỏi quy định)
+ChatForm -&gt; Service : 2.1: hienThiTinNhan()
+Service -&gt; Service : 2.1.1: guiTinNhanTroLy(noiDung)
+Service -&gt; Repo : 2.1.1.1: listDistinctTitles()
+Repo --&gt; Service : 2.1.1.2: Trả về sách
+Service --&gt; ChatForm : 2.1.2: Trả về câu trả lời (kèm sách khớp nếu có)
+ChatForm -&gt; ChatForm : 2.2: Cập nhật khung chat
+ChatForm -&gt; Guest : 2.3: Hiển thị câu trả lời
+Guest -&gt; ChatFrame : 3: Bấm vào sách để xem chi tiết
+ChatFrame -&gt; Guest : 3.1: Hiển thị chi tiết sách
+@enduml
+</code></pre>
 
 <h2 id="prompt-uc16-d-analysis-class-uc16">Prompt UC16-D — Sơ đồ Class: Tìm sách bằng AI theo mô tả</h2>
 <pre><code>Draw an analysis class diagram for use case &quot;UC16 — Tìm sách bằng AI theo mô tả&quot; of the university library management system, following the class standard: only Frm... (form), ...Controller (control) and Entity classes. Do NOT draw Service or Repository classes, and do NOT write stereotypes &lt;&lt;boundary&gt;&gt;, &lt;&lt;control&gt;&gt; or &lt;&lt;entity&gt;&gt; — the role is shown by the class name itself. Class, attribute and method names are in Vietnamese without diacritics, camelCase for attributes and methods, except entity names kept as in the database.
