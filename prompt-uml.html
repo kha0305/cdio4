@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Prompt UML — 74 prompt cho Visual Paradigm — Tài liệu CDIO 4</title>
+<title>Prompt UML — 85 prompt cho Visual Paradigm — Tài liệu CDIO 4</title>
 <meta name="description" content="Tài liệu đồ án CDIO 4 — Website Quản lý Thư viện Đại học: conceive, phân tích thiết kế, prompt UML, kiểm thử, SQL.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>B</text></svg>">
 <link rel="stylesheet" href="style.css?v=9">
@@ -19,7 +19,7 @@
 <div class="side-label">Tài liệu</div>
 <nav class="doc-nav">
 <a href="index.html">Mục lục tổng</a>
-<div class="nav-group">Thiết kế &amp; phân tích</div><a href="conceive.html">Conceive</a><a href="ho-so-thiet-ke.html">Hồ sơ phân tích &amp; thiết kế</a><a href="prompt-uml.html" class="active">Prompt UML (74 prompt)</a><a href="phan-ra.html">Phân rã</a><a href="luong-hoat-dong.html">Luồng hoạt động</a><div class="nav-group">Kiểm thử</div><a href="kich-ban-kiem-thu.html">Kịch bản kiểm thử</a><div class="nav-group">Dữ liệu</div><a href="du-lieu-sql.html">SQL reset CSDL</a><div class="nav-group">Tiến độ</div><a href="tien-do.html">Tiến độ</a><a href="phan-cong.html">Phân công</a>
+<div class="nav-group">Thiết kế &amp; phân tích</div><a href="conceive.html">Conceive</a><a href="ho-so-thiet-ke.html">Hồ sơ phân tích &amp; thiết kế</a><a href="prompt-uml.html" class="active">Prompt UML (85 prompt)</a><a href="phan-ra.html">Phân rã</a><a href="luong-hoat-dong.html">Luồng hoạt động</a><div class="nav-group">Kiểm thử</div><a href="kich-ban-kiem-thu.html">Kịch bản kiểm thử</a><div class="nav-group">Dữ liệu</div><a href="du-lieu-sql.html">SQL reset CSDL</a><div class="nav-group">Tiến độ</div><a href="tien-do.html">Tiến độ</a><a href="phan-cong.html">Phân công</a>
 </nav>
 <div class="side-label">Trong trang này</div>
 <nav class="toc">
@@ -34,13 +34,16 @@
 <a href="#prompt-14-uc01-activity-login" class="toc-prompt">Prompt 14 — UC01 Sơ đồ Activity: Đăng nhập</a>
 <a href="#prompt-15-uc01-sequence-login" class="toc-prompt">Prompt 15 — UC01 Sơ đồ Sequence: Đăng nhập</a>
 <a href="#prompt-16-uc01-analysis-class" class="toc-prompt">Prompt 16 — UC01 Sơ đồ Class: Đăng nhập</a>
-<a href="#uc02-quan-ly-sach-7-prompt" class="toc-group">UC02 — Quản lý sách (7 prompt)</a>
+<a href="#uc02-quan-ly-sach-10-prompt" class="toc-group">UC02 — Quản lý sách (10 prompt)</a>
 <a href="#prompt-3-uc02-use-case-diagram-book-management" class="toc-prompt">Prompt 3 — UC02 Sơ đồ Use Case: Quản lý sách</a>
 <a href="#prompt-17-uc02-activity-book-management-incl-uc15-extension" class="toc-prompt">Prompt 17 — UC02 Sơ đồ Activity: Thêm sách (gồm UC15 mở rộng)</a>
 <a href="#prompt-17b-uc02-activity-edit-book" class="toc-prompt">Prompt 17b — UC02 Sơ đồ Activity: Sửa sách</a>
 <a href="#prompt-17c-uc02-activity-delete-book" class="toc-prompt">Prompt 17c — UC02 Sơ đồ Activity: Xóa sách</a>
 <a href="#prompt-17d-uc02-activity-search-book" class="toc-prompt">Prompt 17d — UC02 Sơ đồ Activity: Tìm kiếm sách</a>
 <a href="#prompt-18-uc02-sequence-add-book-incl-uc15" class="toc-prompt">Prompt 18 — UC02 Sơ đồ Sequence: Thêm sách (gồm UC15)</a>
+<a href="#prompt-18b-uc02-sequence-edit-book" class="toc-prompt">Prompt 18b — UC02 Sơ đồ Sequence: Sửa sách</a>
+<a href="#prompt-18c-uc02-sequence-delete-book" class="toc-prompt">Prompt 18c — UC02 Sơ đồ Sequence: Xóa sách</a>
+<a href="#prompt-18d-uc02-sequence-search-book" class="toc-prompt">Prompt 18d — UC02 Sơ đồ Sequence: Tìm kiếm sách</a>
 <a href="#prompt-19-uc02-analysis-class" class="toc-prompt">Prompt 19 — UC02 Sơ đồ Class: Quản lý sách</a>
 <a href="#uc03-quan-ly-doc-gia-4-prompt" class="toc-group">UC03 — Quản lý độc giả (4 prompt)</a>
 <a href="#prompt-4-uc03-use-case-diagram-reader-management" class="toc-prompt">Prompt 4 — UC03 Sơ đồ Use Case: Quản lý độc giả</a>
@@ -77,10 +80,18 @@
 <a href="#prompt-38-uc09-activity-system-configuration" class="toc-prompt">Prompt 38 — UC09 Sơ đồ Activity: Cấu hình hệ thống</a>
 <a href="#prompt-39-uc09-sequence-system-configuration" class="toc-prompt">Prompt 39 — UC09 Sơ đồ Sequence: Cấu hình hệ thống</a>
 <a href="#prompt-40-uc09-analysis-class" class="toc-prompt">Prompt 40 — UC09 Sơ đồ Class: Cấu hình hệ thống</a>
-<a href="#uc10-quan-ly-tai-khoan-thu-thu-4-prompt" class="toc-group">UC10 — Quản lý tài khoản thủ thư (4 prompt)</a>
+<a href="#uc10-quan-ly-tai-khoan-thu-thu-12-prompt" class="toc-group">UC10 — Quản lý tài khoản thủ thư (12 prompt)</a>
 <a href="#prompt-11-uc10-use-case-diagram-librarian-account-management" class="toc-prompt">Prompt 11 — UC10 Sơ đồ Use Case: Quản lý tài khoản thủ thư</a>
-<a href="#prompt-41-uc10-activity-librarian-account-management" class="toc-prompt">Prompt 41 — UC10 Sơ đồ Activity: Quản lý tài khoản thủ thư</a>
+<a href="#prompt-41-uc10-activity-librarian-account-management" class="toc-prompt">Prompt 41 — UC10 Sơ đồ Activity: Thêm tài khoản thủ thư</a>
+<a href="#prompt-41b-uc10-activity-view-librarian-account-list" class="toc-prompt">Prompt 41b — UC10 Sơ đồ Activity: Xem danh sách tài khoản thủ thư</a>
+<a href="#prompt-41c-uc10-activity-edit-librarian-account" class="toc-prompt">Prompt 41c — UC10 Sơ đồ Activity: Sửa thông tin tài khoản thủ thư</a>
+<a href="#prompt-41d-uc10-activity-delete-librarian-account" class="toc-prompt">Prompt 41d — UC10 Sơ đồ Activity: Xóa tài khoản thủ thư</a>
+<a href="#prompt-41e-uc10-activity-lock-unlock-librarian-account" class="toc-prompt">Prompt 41e — UC10 Sơ đồ Activity: Khóa/Mở khóa tài khoản thủ thư</a>
 <a href="#prompt-42-uc10-sequence-add-librarian-account" class="toc-prompt">Prompt 42 — UC10 Sơ đồ Sequence: Thêm tài khoản thủ thư</a>
+<a href="#prompt-42b-uc10-sequence-view-librarian-account-list" class="toc-prompt">Prompt 42b — UC10 Sơ đồ Sequence: Xem danh sách tài khoản thủ thư</a>
+<a href="#prompt-42c-uc10-sequence-edit-librarian-account" class="toc-prompt">Prompt 42c — UC10 Sơ đồ Sequence: Sửa thông tin tài khoản thủ thư</a>
+<a href="#prompt-42d-uc10-sequence-delete-librarian-account" class="toc-prompt">Prompt 42d — UC10 Sơ đồ Sequence: Xóa tài khoản thủ thư</a>
+<a href="#prompt-42e-uc10-sequence-lock-unlock-librarian-account" class="toc-prompt">Prompt 42e — UC10 Sơ đồ Sequence: Khóa/Mở khóa tài khoản thủ thư</a>
 <a href="#prompt-43-uc10-analysis-class" class="toc-prompt">Prompt 43 — UC10 Sơ đồ Class: Quản lý tài khoản thủ thư</a>
 <a href="#uc11-dat-truoc-sach-4-prompt" class="toc-group">UC11 — Đặt trước sách (4 prompt)</a>
 <a href="#prompt-12-uc11-use-case-diagram-reserve-book" class="toc-prompt">Prompt 12 — UC11 Sơ đồ Use Case: Đặt trước sách</a>
@@ -126,10 +137,10 @@
 </aside>
 <div class="backdrop" id="backdrop"></div>
 <main class="content">
-<h1>Prompt UML — 74 prompt cho Visual Paradigm</h1>
-<p class="meta">Đồ án Website Quản lý Thư viện Đại học &middot; Cập nhật lần cuối: 01/12/2026</p>
+<h1>Prompt UML — 85 prompt cho Visual Paradigm</h1>
+<p class="meta">Đồ án Website Quản lý Thư viện Đại học &middot; Cập nhật lần cuối: 02/12/2026</p>
 <h1>UML PROMPT SET — University Library Management Web App</h1>
-<p>74 prompts; each prompt generates exactly 1 diagram in Visual Paradigm AI.
+<p>85 prompts; each prompt generates exactly 1 diagram in Visual Paradigm AI.
 Select the diagram type stated in the prompt title before pasting.</p>
 <h2 id="mandatory-drawing-conventions-apply-to-every-prompt">MANDATORY DRAWING CONVENTIONS (apply to every prompt)</h2>
 <h3 id="sequence-diagram-exactly-5-lifelines">Sequence diagram — exactly 5 lifelines</h3>
@@ -459,7 +470,7 @@ DangNhapController ..&gt; User : &quot;uses User&quot;
 @enduml
 </code></pre>
 <hr />
-<h2 id="uc02-quan-ly-sach-7-prompt">UC02 — Quản lý sách (7 prompt)</h2><p>Các prompt của UC02, giữ nguyên thứ tự Use Case → Activity → Sequence → Class.</p><h2 id="prompt-3-uc02-use-case-diagram-book-management">Prompt 3 — UC02 Sơ đồ Use Case: Quản lý sách</h2>
+<h2 id="uc02-quan-ly-sach-10-prompt">UC02 — Quản lý sách (10 prompt)</h2><p>Các prompt của UC02, giữ nguyên thứ tự Use Case → Activity → Sequence → Class.</p><h2 id="prompt-3-uc02-use-case-diagram-book-management">Prompt 3 — UC02 Sơ đồ Use Case: Quản lý sách</h2>
 <pre><code>Create exactly 1 Use Case Diagram. Actor: Thủ thư. A single use case: &quot;UC02 Quản lý sách&quot;. Draw the association Thủ thư — UC02. Add a note: &quot;Includes: add (generates QR), edit, delete, search&quot;. Do not add any other use case.
 </code></pre>
 <p>PlantUML:</p>
@@ -677,7 +688,7 @@ stop
 </code></pre>
 <hr />
 <h2 id="prompt-18-uc02-sequence-add-book-incl-uc15">Prompt 18 — UC02 Sơ đồ Sequence: Thêm sách (gồm UC15)</h2>
-<pre><code>Draw a sequence diagram for the &quot;Add book&quot; function (UC02 + UC15) of the university library management system.
+<pre><code>Draw a sequence diagram for the &quot;Add book&quot; flow (UC02 + UC15) of the university library management system.
 
 Mandatory requirements:
 - Exactly 5 lifelines in order from left to right; do NOT draw any extra lifeline.
@@ -686,41 +697,188 @@ Mandatory requirements:
 Lifelines (exactly 5, in order from left to right):
 1. Actor (Thủ thư)
 2. Giao diện (BookPage)
-3. Form (add-book form: title/author/category/publisher/publish year/copy count)
-4. Hệ thống (backend: BookController + BookService + BookRepository + CategoryRepository)
+3. Form (add-book form: title/category/quantity, max 50)
+4. Hệ thống (backend: BookController + BookService + BookRepository)
 5. CSDL (MySQL)
 
 Message flow:
-1. Actor enters the information into the Form (copy count defaults to 1, max 50), clicks &quot;Lưu&quot; → Giao diện.
-2. Giao diện → Form: get the entered data.
-3. Giao diện → Hệ thống: BookController.createBook(data, quantity).
-4. Hệ thống: BookService.createBook(data, quantity) — check data.title is not empty. If empty: return the error &quot;Tiêu đề không được để trống&quot;, end the flow.
-5. Hệ thống: BookService.generateBookCode(category) — Hệ thống: CategoryRepository.findByName(category) → CSDL: SELECT table categories (get code; if none → &quot;SACH&quot;); seq = current max seq of the category + 1 → book_code like &quot;VH-0001&quot;; loop until unique (BookRepository.bookCodeExists).
-6. Hệ thống: for each copy, create Book(qrCode = bookCode, bookCode, status = 'available') → CSDL: INSERT table books (BookRepository.save). Repeat N times per the quantity.
-7. The list of created Books is returned to Giao diện; Giao diện displays the QR codes (per book_code) for the librarian to download/print and reports &quot;Đã tạo N bản&quot;.
+1. Actor clicks &quot;Thêm sách&quot; → Giao diện shows the add form.
+2. Actor enters title, category, quantity (max 50), clicks &quot;Lưu&quot; → Form: submitForm().
+3. Form → Hệ thống: BookController.createBook(thongTin, soLuong).
+4. Hệ thống: BookService.createBook(thongTin, soLuong) — validate the title, generate the book code, save the new book (qr_code = book_code, status = 'available').
+5. alt [Hợp lệ]: Hệ thống returns the new book; Giao diện updates the list and shows &quot;Đã thêm sách&quot;.
+6. alt [Lỗi]: Hệ thống returns the error (missing title / quantity over 50); Giao diện updates the list and shows the error.
 </code></pre>
 <p>PlantUML:</p>
 <pre><code class="language-plantuml">@startuml UC02_Sequence_Add_Book
 actor &quot;Thủ thư&quot; as Actor
 participant &quot;BookPage&quot; as GiaoDien
-participant &quot;Form thêm sách&quot; as Form
+participant &quot;Form&quot; as Form
 participant &quot;Hệ thống&quot; as HeThong
 database &quot;MySQL&quot; as CSDL
-Actor -&gt; Form : Nhập thông tin (số bản mặc định 1, tối đa 50), bấm &quot;Lưu&quot;
-Form -&gt; GiaoDien : Dữ liệu đã nhập
-GiaoDien -&gt; Form : get the entered data
-GiaoDien -&gt; HeThong : BookController.createBook(data, quantity)
-HeThong -&gt; HeThong : BookService.createBook(data, quantity)
-alt data.title rỗng
-  HeThong --&gt; GiaoDien : Lỗi &quot;Tiêu đề không được để trống&quot;
-else data.title không rỗng
-  HeThong -&gt; HeThong : BookService.generateBookCode(category)
-  HeThong -&gt; CSDL : SELECT table categories (CategoryRepository.findByName(category))
-  loop mỗi bản sách
-    HeThong -&gt; CSDL : INSERT table books (BookRepository.save) \nBook(qrCode = bookCode, bookCode, status = 'available')
-  end
-  HeThong --&gt; GiaoDien : Danh sách các Book đã tạo
-  GiaoDien -&gt; GiaoDien : Hiển thị QR code (theo book_code) để tải/in và báo &quot;Đã tạo N bản&quot;
+Actor -&gt; GiaoDien : Bấm &quot;Thêm sách&quot;
+GiaoDien -&gt; GiaoDien : Hiển thị form thêm
+Actor -&gt; Form : Nhập tiêu đề, thể loại, số lượng (tối đa 50), bấm Lưu
+Form -&gt; HeThong : submitForm()
+HeThong -&gt; HeThong : createBook(thongTin, soLuong)
+HeThong -&gt; CSDL : Kiểm tra tiêu đề, sinh mã sách, lưu sách mới (mã QR = mã sách, trạng thái 'Có sẵn')
+alt Hợp lệ
+  CSDL --&gt; HeThong : Trả về kết quả
+  HeThong --&gt; GiaoDien : Trả về sách mới
+  GiaoDien -&gt; GiaoDien : Cập nhật danh sách
+  GiaoDien -&gt; Actor : Hiển thị &quot;Đã thêm sách&quot;
+else Lỗi
+  CSDL --&gt; HeThong : Trả về kết quả
+  HeThong --&gt; GiaoDien : Trả về lỗi (thiếu tiêu đề / số lượng quá 50)
+  GiaoDien -&gt; GiaoDien : Cập nhật danh sách
+  GiaoDien -&gt; Actor : Hiển thị lỗi
+end
+@enduml
+</code></pre>
+<hr />
+<h2 id="prompt-18b-uc02-sequence-edit-book">Prompt 18b — UC02 Sơ đồ Sequence: Sửa sách</h2>
+<pre><code>Draw a sequence diagram for the &quot;Edit book&quot; flow (UC02) of the university library management system.
+
+Mandatory requirements:
+- Exactly 5 lifelines in order from left to right; do NOT draw any extra lifeline.
+- On every message arrow write the full function name with parameters; do not write generic descriptions. Backend steps follow the pattern &quot;Hệ thống: ServiceName.functionName(params)&quot;.
+
+Lifelines (exactly 5, in order from left to right):
+1. Actor (Thủ thư)
+2. Giao diện (BookPage)
+3. Form (edit-book form: current info)
+4. Hệ thống (backend: BookController + BookService + BookRepository)
+5. CSDL (MySQL)
+
+Message flow:
+1. Actor clicks &quot;Sửa&quot; on a row → Giao diện shows the form with the current info.
+2. Actor edits the info, clicks &quot;Lưu&quot; → Form: submitForm().
+3. Form → Hệ thống: BookController.updateBook(id, thongTin).
+4. Hệ thống: BookService.updateBook(id, thongTin) — validate and update the book (book_code, qr_code and status never change); a new cover image (JPEG/PNG/WebP ≤ 2MB) replaces the old file.
+5. alt [Hợp lệ]: Hệ thống returns the updated book; Giao diện updates the list and shows &quot;Đã cập nhật&quot;.
+6. alt [Lỗi]: Hệ thống returns the error (book not found / cover wrong format or over 2MB); Giao diện updates the list and shows the error.
+</code></pre>
+<p>PlantUML:</p>
+<pre><code class="language-plantuml">@startuml UC02_Sequence_Edit_Book
+actor &quot;Thủ thư&quot; as Actor
+participant &quot;BookPage&quot; as GiaoDien
+participant &quot;Form&quot; as Form
+participant &quot;Hệ thống&quot; as HeThong
+database &quot;MySQL&quot; as CSDL
+Actor -&gt; GiaoDien : Bấm &quot;Sửa&quot; trên 1 dòng
+GiaoDien -&gt; GiaoDien : Hiển thị form với thông tin hiện tại
+Actor -&gt; Form : Sửa thông tin, bấm Lưu
+Form -&gt; HeThong : submitForm()
+HeThong -&gt; HeThong : updateBook(id, thongTin)
+HeThong -&gt; CSDL : Kiểm tra và cập nhật sách (không đổi mã sách / mã QR / trạng thái)
+alt Hợp lệ
+  CSDL --&gt; HeThong : Trả về kết quả
+  HeThong --&gt; GiaoDien : Trả về sách đã cập nhật
+  GiaoDien -&gt; GiaoDien : Cập nhật danh sách
+  GiaoDien -&gt; Actor : Hiển thị &quot;Đã cập nhật&quot;
+else Lỗi
+  CSDL --&gt; HeThong : Trả về kết quả
+  HeThong --&gt; GiaoDien : Trả về lỗi (không tìm thấy sách / bìa sai định dạng hoặc quá 2MB)
+  GiaoDien -&gt; GiaoDien : Cập nhật danh sách
+  GiaoDien -&gt; Actor : Hiển thị lỗi
+end
+@enduml
+</code></pre>
+<hr />
+<h2 id="prompt-18c-uc02-sequence-delete-book">Prompt 18c — UC02 Sơ đồ Sequence: Xóa sách</h2>
+<pre><code>Draw a sequence diagram for the &quot;Delete book&quot; flow (UC02) of the university library management system.
+
+Mandatory requirements:
+- Exactly 5 lifelines in order from left to right; do NOT draw any extra lifeline.
+- On every message arrow write the full function name with parameters; do not write generic descriptions. Backend steps follow the pattern &quot;Hệ thống: ServiceName.functionName(params)&quot;.
+
+Lifelines (exactly 5, in order from left to right):
+1. Actor (Thủ thư)
+2. Giao diện (BookPage)
+3. Form (delete-confirm dialog)
+4. Hệ thống (backend: BookController + BookService + BookRepository)
+5. CSDL (MySQL)
+
+Message flow:
+1. Actor clicks &quot;Xóa&quot; on a row → Giao diện asks for confirmation.
+2. Actor confirms → Form: confirmDelete().
+3. Form → Hệ thống: BookController.deleteBook(id).
+4. Hệ thống: BookService.deleteBook(id) — refuse to delete a book that is currently on loan or has loan/return or reservation history, then delete the book.
+5. alt [Hợp lệ]: Hệ thống returns &quot;Đã xóa sách&quot;; Giao diện updates the list and shows &quot;Đã xóa sách&quot;.
+6. alt [Lỗi]: Hệ thống returns the error (book on loan / book has loan-return or reservation history); Giao diện updates the list and shows the error.
+</code></pre>
+<p>PlantUML:</p>
+<pre><code class="language-plantuml">@startuml UC02_Sequence_Delete_Book
+actor &quot;Thủ thư&quot; as Actor
+participant &quot;BookPage&quot; as GiaoDien
+participant &quot;Form&quot; as Form
+participant &quot;Hệ thống&quot; as HeThong
+database &quot;MySQL&quot; as CSDL
+Actor -&gt; GiaoDien : Bấm &quot;Xóa&quot; trên 1 dòng
+GiaoDien -&gt; GiaoDien : Hỏi xác nhận xóa
+Actor -&gt; Form : Xác nhận xóa
+Form -&gt; HeThong : confirmDelete()
+HeThong -&gt; HeThong : deleteBook(id)
+HeThong -&gt; CSDL : Kiểm tra (không xóa sách đang được mượn, không xóa sách đã có lịch sử), xóa sách
+alt Hợp lệ
+  CSDL --&gt; HeThong : Trả về kết quả
+  HeThong --&gt; GiaoDien : Trả về &quot;Đã xóa sách&quot;
+  GiaoDien -&gt; GiaoDien : Cập nhật danh sách
+  GiaoDien -&gt; Actor : Hiển thị &quot;Đã xóa sách&quot;
+else Lỗi
+  CSDL --&gt; HeThong : Trả về kết quả
+  HeThong --&gt; GiaoDien : Trả về lỗi (sách đang được mượn / sách đã có lịch sử mượn trả hoặc đặt trước)
+  GiaoDien -&gt; GiaoDien : Cập nhật danh sách
+  GiaoDien -&gt; Actor : Hiển thị lỗi
+end
+@enduml
+</code></pre>
+<hr />
+<h2 id="prompt-18d-uc02-sequence-search-book">Prompt 18d — UC02 Sơ đồ Sequence: Tìm kiếm sách</h2>
+<pre><code>Draw a sequence diagram for the &quot;Search books&quot; flow (UC02) of the university library management system.
+
+Mandatory requirements:
+- Exactly 5 lifelines in order from left to right; do NOT draw any extra lifeline.
+- On every message arrow write the full function name with parameters; do not write generic descriptions. Backend steps follow the pattern &quot;Hệ thống: ServiceName.functionName(params)&quot;.
+
+Lifelines (exactly 5, in order from left to right):
+1. Actor (Thủ thư)
+2. Giao diện (BookPage: book list + search box)
+3. Form (search filters: status / publisher / year)
+4. Hệ thống (backend: BookController + BookService + BookRepository)
+5. CSDL (MySQL)
+
+Message flow:
+1. Actor opens the &quot;Quản lý sách&quot; page → Giao diện shows the book list and the search box.
+2. Actor enters a keyword, picks filters (status / publisher / year), clicks &quot;Tìm&quot; → Form: load().
+3. Form → Hệ thống: BookController.search(tuKhoa, theLoai, trang, gioiHan, boLoc).
+4. Hệ thống: BookService.search(tuKhoa, theLoai, trang, gioiHan, boLoc) → CSDL: query books by keyword and filters.
+5. alt [Tìm thấy sách]: Hệ thống returns the book list; Giao diện updates the table and shows the list.
+6. alt [Không tìm thấy sách]: Hệ thống returns an empty list; Giao diện updates the table and shows the empty list.
+</code></pre>
+<p>PlantUML:</p>
+<pre><code class="language-plantuml">@startuml UC02_Sequence_Search_Book
+actor &quot;Thủ thư&quot; as Actor
+participant &quot;BookPage&quot; as GiaoDien
+participant &quot;Form&quot; as Form
+participant &quot;Hệ thống&quot; as HeThong
+database &quot;MySQL&quot; as CSDL
+Actor -&gt; GiaoDien : Mở trang &quot;Quản lý sách&quot;
+GiaoDien -&gt; GiaoDien : Hiển thị danh sách sách và ô tìm kiếm
+Actor -&gt; Form : Nhập từ khóa, chọn bộ lọc (trạng thái / NXB / năm), bấm Tìm
+Form -&gt; HeThong : load()
+HeThong -&gt; HeThong : search(tuKhoa, theLoai, trang, gioiHan, boLoc)
+HeThong -&gt; CSDL : Truy vấn sách theo từ khóa và bộ lọc
+alt Tìm thấy sách
+  CSDL --&gt; HeThong : Trả về danh sách sách
+  HeThong --&gt; GiaoDien : Trả về danh sách sách
+  GiaoDien -&gt; GiaoDien : Cập nhật bảng sách
+  GiaoDien -&gt; Actor : Hiển thị danh sách sách
+else Không tìm thấy sách
+  CSDL --&gt; HeThong : Trả về danh sách sách
+  HeThong --&gt; GiaoDien : Trả về danh sách sách
+  GiaoDien -&gt; GiaoDien : Cập nhật bảng sách
+  GiaoDien -&gt; Actor : Hiển thị danh sách trống
 end
 @enduml
 </code></pre>
@@ -2278,25 +2436,96 @@ CauHinhController ..&gt; Settings : &quot;uses Settings&quot;
 @enduml
 </code></pre>
 <hr />
-<h2 id="uc10-quan-ly-tai-khoan-thu-thu-4-prompt">UC10 — Quản lý tài khoản thủ thư (4 prompt)</h2><p>Các prompt của UC10, giữ nguyên thứ tự Use Case → Activity → Sequence → Class.</p><h2 id="prompt-11-uc10-use-case-diagram-librarian-account-management">Prompt 11 — UC10 Sơ đồ Use Case: Quản lý tài khoản thủ thư</h2>
-<pre><code>Create exactly 1 Use Case Diagram. Actor: Admin. A single use case: &quot;UC10 Quản lý tài khoản thủ thư&quot;. Draw the association Admin — UC10. Add a note: &quot;Includes: create, lock/unlock, delete; cannot delete your own account&quot;. Do not add any other use case.
+<h2 id="uc10-quan-ly-tai-khoan-thu-thu-12-prompt">UC10 — Quản lý tài khoản thủ thư (12 prompt)</h2><p>Các prompt của UC10, giữ nguyên thứ tự Use Case → Activity → Sequence → Class.</p><h2 id="prompt-11-uc10-use-case-diagram-librarian-account-management">Prompt 11 — UC10 Sơ đồ Use Case: Quản lý tài khoản thủ thư</h2>
+<pre><code>Create exactly 1 Use Case Diagram. Actor: Admin. System boundary: &quot;Quản lý tài khoản&quot;. Draw 5 use cases inside the boundary: &quot;Thêm tài khoản thủ thư&quot;, &quot;Xem danh sách tài khoản thủ thư&quot;, &quot;Sửa thông tin tài khoản thủ thư&quot;, &quot;Xóa tài khoản thủ thư&quot;, &quot;Khóa/mở khóa tài khoản thủ thư&quot;. Draw the association Admin — each use case. Add a separate use case &quot;Đăng nhập&quot; outside the boundary, connected with &lt;&lt;Include&gt;&gt; from each of the 5 use cases. Do not add any other use case.
 </code></pre>
 <p>PlantUML:</p>
 <pre><code class="language-plantuml">@startuml UC10_UseCase_Librarian_Account_Management
 left to right direction
 actor Admin as Admin
-rectangle &quot;Thư viện Đại học&quot; {
-  usecase &quot;UC10 Quản lý tài khoản thủ thư&quot; as UC10
+rectangle &quot;Quản lý tài khoản&quot; {
+  usecase &quot;Thêm tài khoản thủ thư&quot; as Them
+  usecase &quot;Xem danh sách tài khoản thủ thư&quot; as Xem
+  usecase &quot;Sửa thông tin tài khoản thủ thư&quot; as Sua
+  usecase &quot;Xóa tài khoản thủ thư&quot; as Xoa
+  usecase &quot;Khóa/mở khóa tài khoản thủ thư&quot; as KhoaMo
 }
-Admin --&gt; UC10
+usecase &quot;Đăng nhập&quot; as DangNhap
+Admin --&gt; Them
+Admin --&gt; Xem
+Admin --&gt; Sua
+Admin --&gt; Xoa
+Admin --&gt; KhoaMo
+Them ..&gt; DangNhap : &lt;&lt;Include&gt;&gt;
+Xem ..&gt; DangNhap : &lt;&lt;Include&gt;&gt;
+Sua ..&gt; DangNhap : &lt;&lt;Include&gt;&gt;
+Xoa ..&gt; DangNhap : &lt;&lt;Include&gt;&gt;
+KhoaMo ..&gt; DangNhap : &lt;&lt;Include&gt;&gt;
 @enduml
 </code></pre>
 <hr />
-<h2 id="prompt-41-uc10-activity-librarian-account-management">Prompt 41 — UC10 Sơ đồ Activity: Quản lý tài khoản thủ thư</h2>
-<pre><code>Draw an activity diagram for use case &quot;UC10 — Quản lý tài khoản thủ thư&quot; of the university library management system.
+<h2 id="prompt-41-uc10-activity-librarian-account-management">Prompt 41 — UC10 Sơ đồ Activity: Thêm tài khoản thủ thư</h2>
+<pre><code>Draw an activity diagram for the &quot;Add librarian account&quot; flow of use case &quot;UC10 — Quản lý tài khoản thủ thư&quot; of the university library management system.
 
 Mandatory requirement: use exactly 4 swimlanes: Actor | Giao diện | Hệ thống | CSDL. Every activity and decision node must be placed in the correct lane (write the lane name in square brackets at the start of each step).
-- Actor: user actions (clicking buttons, entering data, scanning QR codes).
+- Actor: user actions (clicking buttons, entering data).
+- Giao diện: rendering pages/forms/notifications, navigation.
+- Hệ thống: data validation, business logic, code generation, calculations.
+- CSDL: all data read/write operations (state the table explicitly).
+
+Actor(s): Admin.
+
+Activity flow:
+- [Actor] Start point: Admin opens the &quot;Quản lý tài khoản&quot; page and clicks &quot;Thêm tài khoản&quot;.
+- [Giao diện] Show the add-account form.
+- [Actor] Enter the librarian account info and click &quot;Lưu&quot;.
+- [Hệ thống] Decision node: Is any required field missing (username / full name) or is the password under 6 characters?
+  - Branch Yes: [Giao diện] show the error on the form; [Actor] re-enter the info (back to the form).
+  - Branch No: [Hệ thống] Decision node: Does the username already exist?
+    - Branch Yes: [Giao diện] show &quot;Tên đăng nhập đã tồn tại&quot;; [Giao diện] show the unchanged account list.
+    - Branch No: [Hệ thống] save the new account; [CSDL] INSERT table users (role = 'librarian'); [Giao diện] update the account list and show &quot;Đã thêm tài khoản&quot;.
+- End point.
+</code></pre>
+<p>PlantUML:</p>
+<pre><code class="language-plantuml">@startuml UC10_Activity_Add_Librarian_Account
+|Actor|
+start
+:Bấm &quot;Thêm tài khoản&quot;;
+|Giao diện|
+:Hiển thị form thêm tài khoản;
+|Actor|
+:Nhập thông tin tài khoản thủ thư;
+:Bấm Lưu;
+|Hệ thống|
+if (Thiếu tên đăng nhập/họ tên hoặc mật khẩu dưới 6 ký tự?) then (có)
+  |Giao diện|
+  :Hiển thị thông báo lỗi trên form;
+  |Actor|
+  :Nhập lại thông tin;
+else (không)
+  if (Trùng tên đăng nhập?) then (có)
+    |Giao diện|
+    :Báo lỗi tên đăng nhập đã tồn tại;
+    :Hiển thị danh sách tài khoản không thay đổi;
+  else (không)
+    |Hệ thống|
+    :Lưu tài khoản mới;
+    |CSDL|
+    :INSERT bảng users (role bằng librarian);
+    |Giao diện|
+    :Cập nhật danh sách tài khoản;
+    :Hiển thị &quot;Đã thêm tài khoản&quot;;
+  endif
+endif
+stop
+@enduml
+</code></pre>
+<hr />
+<h2 id="prompt-41b-uc10-activity-view-librarian-account-list">Prompt 41b — UC10 Sơ đồ Activity: Xem danh sách tài khoản thủ thư</h2>
+<pre><code>Draw an activity diagram for the &quot;View librarian account list&quot; flow of use case &quot;UC10 — Quản lý tài khoản thủ thư&quot; of the university library management system.
+
+Mandatory requirement: use exactly 4 swimlanes: Actor | Giao diện | Hệ thống | CSDL. Every activity and decision node must be placed in the correct lane (write the lane name in square brackets at the start of each step).
+- Actor: user actions (clicking buttons, entering data).
 - Giao diện: rendering pages/forms/notifications, navigation.
 - Hệ thống: data validation, business logic, code generation, calculations.
 - CSDL: all data read/write operations (state the table explicitly).
@@ -2305,65 +2534,174 @@ Actor(s): Admin.
 
 Activity flow:
 - [Actor] Start point: Admin opens the &quot;Quản lý tài khoản&quot; page.
-- [Hệ thống] Query the CSDL; [Giao diện] show the list of librarian accounts (name, username, active status), with a search box and sorting.
-- [Actor] Decision node: Which action?
-  - Branch &quot;Add&quot;: [Giao diện] show the form (full name, username, password, role).
-    - [Actor] Enter and click &quot;Lưu&quot;.
-    - [Hệ thống] Decision node: Is the data valid? (username not yet in the CSDL; password meets the policy: at least 8 characters, 1 uppercase, 1 lowercase, 1 digit or special character)
-      - Branch No: [Giao diện] show the corresponding error, back to the form.
-      - Branch Yes: [Hệ thống] hash the password with bcrypt; [CSDL] INSERT table users (role = 'librarian', active = 1); [Giao diện] show &quot;Thêm thành công&quot;.
-  - Branch &quot;Lock/Unlock&quot;: [CSDL] UPDATE table users SET active; [Giao diện] show the confirmation. A locked account cannot log in (UC01 blocks it at the active check).
-  - Branch &quot;Reset password&quot;: [Hệ thống] generate a new policy-compliant password, hash with bcrypt; [CSDL] UPDATE table users; [Giao diện] show the new password to the Admin (the Admin forwards it to the librarian).
+- [Actor] Request the account list.
+- [Hệ thống] Receive the request and query the CSDL (admin and librarian accounts); [CSDL] SELECT table users.
+- [Hệ thống] Aggregate the account list.
+- [Giao diện] Show the librarian account list.
 - End point.
 </code></pre>
 <p>PlantUML:</p>
-<pre><code class="language-plantuml">@startuml UC10_Activity_Librarian_Account_Management
+<pre><code class="language-plantuml">@startuml UC10_Activity_View_Librarian_Account_List
 |Actor|
 start
-:Admin mở trang Quản lý tài khoản;
+:Mở trang &quot;Quản lý tài khoản&quot;;
+:Yêu cầu danh sách tài khoản;
 |Hệ thống|
-:Truy vấn CSDL;
+:Nhận yêu cầu xem danh sách;
+:Truy vấn các tài khoản thủ thư;
+|CSDL|
+:SELECT bảng users;
+|Hệ thống|
+:Tổng hợp danh sách tài khoản;
 |Giao diện|
-:Hiển thị danh sách tài khoản thủ thư (tên, tên đăng nhập, trạng thái hoạt động), kèm ô tìm kiếm và sắp xếp;
+:Hiển thị các danh sách tài khoản thủ thư;
+stop
+@enduml
+</code></pre>
+<hr />
+<h2 id="prompt-41c-uc10-activity-edit-librarian-account">Prompt 41c — UC10 Sơ đồ Activity: Sửa thông tin tài khoản thủ thư</h2>
+<pre><code>Draw an activity diagram for the &quot;Edit librarian account&quot; flow of use case &quot;UC10 — Quản lý tài khoản thủ thư&quot; of the university library management system.
+
+Mandatory requirement: use exactly 4 swimlanes: Actor | Giao diện | Hệ thống | CSDL. Every activity and decision node must be placed in the correct lane (write the lane name in square brackets at the start of each step).
+- Actor: user actions (clicking buttons, entering data).
+- Giao diện: rendering pages/forms/notifications, navigation.
+- Hệ thống: data validation, business logic, code generation, calculations.
+- CSDL: all data read/write operations (state the table explicitly).
+
+Actor(s): Admin.
+
+Activity flow:
+- [Actor] Start point: Admin clicks &quot;Sửa&quot; on a row of the account table.
+- [Giao diện] Show the form with the current info.
+- [Actor] Edit the info on the form and click &quot;Lưu&quot;.
+- [Hệ thống] Decision node: Is the data valid? (duplicate username / phone number wrong format / email wrong format or duplicate)
+  - Branch No (has errors): [Giao diện] show the error; [Actor] re-enter the info (back to the form).
+  - Branch Yes: [Hệ thống] update the account; [CSDL] UPDATE table users; [Giao diện] show &quot;Đã cập nhật&quot; and update the account list.
+- End point.
+</code></pre>
+<p>PlantUML:</p>
+<pre><code class="language-plantuml">@startuml UC10_Activity_Edit_Librarian_Account
 |Actor|
-if (Chọn hành động nào?) then (Thêm)
+start
+:Bấm &quot;Sửa&quot; trên 1 dòng trong bảng tài khoản;
+|Giao diện|
+:Hiển thị form với thông tin hiện tại;
+|Actor|
+:Nhập lại thông tin trên form và bấm Lưu;
+|Hệ thống|
+if (Trùng tên đăng nhập / SĐT sai định dạng / email sai định dạng hoặc trùng?) then (có lỗi)
   |Giao diện|
-  :Hiển thị form (họ tên, tên đăng nhập, mật khẩu, vai trò);
-  repeat
-    |Actor|
-    :Nhập và bấm Lưu;
-    |Hệ thống|
-    :Kiểm tra dữ liệu (tên đăng nhập chưa có trong CSDL; mật khẩu đúng chính sách: ít nhất 8 ký tự, 1 chữ hoa, 1 chữ thường, 1 chữ số hoặc ký tự đặc biệt);
-    if (Dữ liệu hợp lệ?) then (không)
-      |Giao diện|
-      :Hiển thị lỗi tương ứng;
-    endif
-  repeat while (Dữ liệu hợp lệ?) is (không)
+  :Hiển thị thông báo lỗi;
+  |Actor|
+  :Nhập lại thông tin trên form;
+else (hợp lệ)
   |Hệ thống|
-  :Hash mật khẩu bằng bcrypt;
-  |CSDL|
-  :INSERT bảng users (role bằng librarian, active bằng 1);
-  |Giao diện|
-  :Hiển thị thông báo Thêm thành công;
-elseif (Khóa hoặc Mở khóa) then
-  |CSDL|
-  :UPDATE bảng users SET active;
-  |Giao diện|
-  :Hiển thị xác nhận. Tài khoản bị khóa không thể đăng nhập (UC01 chặn ở bước kiểm tra active);
-elseif (Đặt lại mật khẩu) then
-  |Hệ thống|
-  :Sinh mật khẩu mới đúng chính sách, hash bằng bcrypt;
+  :Cập nhật tài khoản trong CSDL;
   |CSDL|
   :UPDATE bảng users;
   |Giao diện|
-  :Hiển thị mật khẩu mới cho Admin (Admin chuyển cho thủ thư);
+  :Hiển thị &quot;Đã cập nhật&quot; và cập nhật danh sách tài khoản;
 endif
 stop
 @enduml
 </code></pre>
 <hr />
+<h2 id="prompt-41d-uc10-activity-delete-librarian-account">Prompt 41d — UC10 Sơ đồ Activity: Xóa tài khoản thủ thư</h2>
+<pre><code>Draw an activity diagram for the &quot;Delete librarian account&quot; flow of use case &quot;UC10 — Quản lý tài khoản thủ thư&quot; of the university library management system.
+
+Mandatory requirement: use exactly 4 swimlanes: Actor | Giao diện | Hệ thống | CSDL. Every activity and decision node must be placed in the correct lane (write the lane name in square brackets at the start of each step).
+- Actor: user actions (clicking buttons, entering data).
+- Giao diện: rendering pages/forms/notifications, navigation.
+- Hệ thống: data validation, business logic, code generation, calculations.
+- CSDL: all data read/write operations (state the table explicitly).
+
+Actor(s): Admin.
+
+Activity flow:
+- [Actor] Start point: Admin clicks &quot;Xóa&quot; on a row of the account table.
+- [Giao diện] Show the confirm-delete dialog.
+- [Actor] Decision node: Confirm the deletion?
+  - Branch No (Hủy): [Giao diện] close the dialog, do not delete.
+  - Branch Yes (Có): [Hệ thống] delete the account; [CSDL] DELETE table users; [Giao diện] update the account list and show &quot;Đã xóa tài khoản&quot;.
+- End point.
+</code></pre>
+<p>PlantUML:</p>
+<pre><code class="language-plantuml">@startuml UC10_Activity_Delete_Librarian_Account
+|Actor|
+start
+:Bấm &quot;Xóa&quot; trên một dòng trong bảng tài khoản;
+|Giao diện|
+:Hiển thị hộp thoại hỏi xác nhận xóa;
+|Actor|
+if (Xác nhận xóa?) then (có)
+  |Hệ thống|
+  :Xóa tài khoản khỏi CSDL;
+  |CSDL|
+  :DELETE bảng users;
+  |Giao diện|
+  :Cập nhật lại danh sách tài khoản;
+  :Hiển thị &quot;Đã xóa tài khoản&quot;;
+else (hủy)
+  |Giao diện|
+  :Đóng hộp thoại, không thực hiện xóa;
+endif
+stop
+@enduml
+</code></pre>
+<hr />
+<h2 id="prompt-41e-uc10-activity-lock-unlock-librarian-account">Prompt 41e — UC10 Sơ đồ Activity: Khóa/Mở khóa tài khoản thủ thư</h2>
+<pre><code>Draw an activity diagram for the &quot;Lock/Unlock librarian account&quot; flow of use case &quot;UC10 — Quản lý tài khoản thủ thư&quot; of the university library management system.
+
+Mandatory requirement: use exactly 4 swimlanes: Actor | Giao diện | Hệ thống | CSDL. Every activity and decision node must be placed in the correct lane (write the lane name in square brackets at the start of each step).
+- Actor: user actions (clicking buttons, entering data).
+- Giao diện: rendering pages/forms/notifications, navigation.
+- Hệ thống: data validation, business logic, code generation, calculations.
+- CSDL: all data read/write operations (state the table explicitly).
+
+Actor(s): Admin.
+
+Activity flow:
+- [Actor] Start point: Admin clicks the Lock/Unlock button on a row of the librarian account table.
+- [Giao diện] Send the lock/unlock request to the system.
+- [Hệ thống] Receive the request and check the account status.
+- [Hệ thống] Decision node: Is the account currently locked?
+  - Branch No: [Hệ thống] prepare to lock the account (active → locked); [CSDL] UPDATE table users SET active = 0.
+  - Branch Yes: [Hệ thống] prepare to unlock the account (locked → active); [CSDL] UPDATE table users SET active = 1.
+- [Hệ thống] Receive the update result from the CSDL.
+- [Giao diện] Update the account list and show the lock/unlock result.
+- End point.
+</code></pre>
+<p>PlantUML:</p>
+<pre><code class="language-plantuml">@startuml UC10_Activity_Lock_Unlock_Librarian_Account
+|Actor|
+start
+:Nhấn nút Khóa/Mở trên một dòng trong bảng tài khoản thủ thư;
+|Giao diện|
+:Gửi yêu cầu khóa/mở khóa tài khoản tới hệ thống;
+|Hệ thống|
+:Nhận yêu cầu và kiểm tra trạng thái tài khoản;
+if (Tài khoản đang bị khóa?) then (có)
+  :Chuẩn bị mở khóa tài khoản;
+  :Đổi trạng thái: bị khóa → đang hoạt động;
+else (không)
+  :Chuẩn bị khóa tài khoản;
+  :Đổi trạng thái: đang hoạt động → bị khóa;
+endif
+:Cập nhật trạng thái tài khoản;
+|CSDL|
+:UPDATE bảng users SET active;
+:Lưu thay đổi trạng thái;
+|Hệ thống|
+:Nhận kết quả cập nhật từ CSDL;
+|Giao diện|
+:Cập nhật lại danh sách tài khoản;
+:Hiển thị kết quả khóa/mở khóa;
+stop
+@enduml
+</code></pre>
+<hr />
 <h2 id="prompt-42-uc10-sequence-add-librarian-account">Prompt 42 — UC10 Sơ đồ Sequence: Thêm tài khoản thủ thư</h2>
-<pre><code>Draw a sequence diagram for use case &quot;UC10 — Quản lý tài khoản thủ thư&quot; (the add-new flow) of the university library management system.
+<pre><code>Draw a sequence diagram for the &quot;Add librarian account&quot; flow of use case &quot;UC10 — Quản lý tài khoản thủ thư&quot; of the university library management system.
 
 Mandatory requirements:
 - Exactly 5 lifelines in order from left to right; do NOT draw any extra lifeline.
@@ -2372,18 +2710,17 @@ Mandatory requirements:
 Lifelines (exactly 5, in order from left to right):
 1. Actor (Admin)
 2. Giao diện (AccountsPage)
-3. Form (add-account form: full name/username/password/role)
+3. Form (add-account form: full name/username/password)
 4. Hệ thống (backend: AccountController + AccountService + UserRepository)
 5. CSDL (MySQL)
 
 Message flow:
-1. Actor fills the form, clicks &quot;Lưu&quot; → Giao diện.
-2. Giao diện → Form: get the entered data.
-3. Giao diện → Hệ thống: AccountController.createAccount(dto).
-4. Hệ thống: AccountService.createAccount(dto) — validate the password policy; Hệ thống: UserRepository.findByUsername(username) → CSDL: SELECT table users. If it already exists: return the error &quot;Tên đăng nhập đã được sử dụng&quot;, end the flow.
-5. Hệ thống: hash the password with bcrypt, create User(role = 'librarian', active = 1).
-6. Hệ thống → CSDL: INSERT table users (UserRepository.save).
-7. The result is returned to Giao diện; Giao diện shows &quot;Thêm tài khoản thành công&quot; and reloads the list.
+1. Actor clicks &quot;Thêm tài khoản&quot; → Giao diện shows the add form.
+2. Actor enters the info, clicks &quot;Lưu&quot; → Form: submitForm().
+3. Form → Hệ thống: AccountController.createLibrarian(thongTin).
+4. Hệ thống: AccountService.createLibrarian(thongTin) — create the librarian account; validate the password policy (at least 6 characters) and check for a duplicate username.
+5. alt [Hợp lệ]: Hệ thống returns the new account; Giao diện updates the list and shows &quot;Đã thêm tài khoản&quot;.
+6. alt [Lỗi]: Hệ thống returns the error (missing info / password under 6 characters / duplicate username); Giao diện updates the list and shows the error.
 </code></pre>
 <p>PlantUML:</p>
 <pre><code class="language-plantuml">@startuml UC10_Sequence_Add_Librarian_Account
@@ -2392,21 +2729,189 @@ participant &quot;AccountsPage&quot; as GiaoDien
 participant &quot;Form thêm tài khoản&quot; as Form
 participant &quot;Hệ thống&quot; as HeThong
 database &quot;MySQL&quot; as CSDL
-Actor -&gt; Form : Điền form, bấm &quot;Lưu&quot;
-Form -&gt; GiaoDien : Dữ liệu đã nhập
-GiaoDien -&gt; Form : get the entered data
-GiaoDien -&gt; HeThong : AccountController.createAccount(dto)
-HeThong -&gt; HeThong : AccountService.createAccount(dto)
-HeThong -&gt; HeThong : Validate password policy
-HeThong -&gt; CSDL : SELECT table users (UserRepository.findByUsername(username))
-alt username đã tồn tại
-  HeThong --&gt; GiaoDien : Lỗi &quot;Tên đăng nhập đã được sử dụng&quot;
-else username chưa tồn tại
-  HeThong -&gt; HeThong : Hash mật khẩu bằng bcrypt, tạo User(role = 'librarian', active = 1)
-  HeThong -&gt; CSDL : INSERT table users (UserRepository.save)
-  HeThong --&gt; GiaoDien : Kết quả tạo tài khoản
-  GiaoDien -&gt; GiaoDien : Hiển thị &quot;Thêm tài khoản thành công&quot; và tải lại danh sách
+Actor -&gt; GiaoDien : Bấm &quot;Thêm tài khoản&quot;
+GiaoDien -&gt; GiaoDien : Hiển thị form thêm
+Actor -&gt; Form : Nhập thông tin, bấm Lưu
+Form -&gt; HeThong : submitForm()
+HeThong -&gt; HeThong : createLibrarian(thongTin)
+HeThong -&gt; HeThong : createLibrarian()
+alt Hợp lệ
+  HeThong --&gt; GiaoDien : Trả về tài khoản mới
+  GiaoDien -&gt; GiaoDien : Cập nhật danh sách
+  GiaoDien -&gt; Actor : Hiển thị &quot;Đã thêm tài khoản&quot;
+else Lỗi
+  HeThong --&gt; GiaoDien : Trả về lỗi (thiếu thông tin / mật khẩu dưới 6 ký tự / trùng tên đăng nhập)
+  GiaoDien -&gt; GiaoDien : Cập nhật danh sách
+  GiaoDien -&gt; Actor : Hiển thị lỗi
 end
+@enduml
+</code></pre>
+<hr />
+<h2 id="prompt-42b-uc10-sequence-view-librarian-account-list">Prompt 42b — UC10 Sơ đồ Sequence: Xem danh sách tài khoản thủ thư</h2>
+<pre><code>Draw a sequence diagram for the &quot;View librarian account list&quot; flow of use case &quot;UC10 — Quản lý tài khoản thủ thư&quot; of the university library management system.
+
+Mandatory requirements:
+- Exactly 5 lifelines in order from left to right; do NOT draw any extra lifeline.
+- On every message arrow write the full function name with parameters; do not write generic descriptions. Backend steps follow the pattern &quot;Hệ thống: ServiceName.functionName(params)&quot;.
+
+Lifelines (exactly 5, in order from left to right):
+1. Actor (Admin)
+2. Giao diện (AccountsPage)
+3. Form (account table)
+4. Hệ thống (backend: AccountController + AccountService + UserRepository)
+5. CSDL (MySQL)
+
+Message flow:
+1. Actor opens the &quot;Quản lý tài khoản&quot; page → Form: load().
+2. Form → Hệ thống: AccountController.listAccounts().
+3. Hệ thống: AccountService.listAccounts() → CSDL: query admin and librarian accounts (SELECT table users).
+4. CSDL returns the account list to the Hệ thống; the Hệ thống returns the list to the Giao diện.
+5. Giao diện updates the account table and shows the account list.
+</code></pre>
+<p>PlantUML:</p>
+<pre><code class="language-plantuml">@startuml UC10_Sequence_View_Librarian_Account_List
+actor &quot;Admin&quot; as Actor
+participant &quot;AccountsPage&quot; as GiaoDien
+participant &quot;Form&quot; as Form
+participant &quot;Hệ thống&quot; as HeThong
+database &quot;MySQL&quot; as CSDL
+Actor -&gt; Form : Mở trang &quot;Quản lý tài khoản&quot;
+Form -&gt; HeThong : load()
+HeThong -&gt; HeThong : listAccounts()
+HeThong -&gt; CSDL : Truy vấn tài khoản admin và thủ thư
+CSDL --&gt; HeThong : Trả về danh sách tài khoản
+HeThong --&gt; GiaoDien : Trả về danh sách tài khoản
+GiaoDien -&gt; GiaoDien : Cập nhật bảng tài khoản
+GiaoDien -&gt; Actor : Hiển thị danh sách tài khoản
+@enduml
+</code></pre>
+<hr />
+<h2 id="prompt-42c-uc10-sequence-edit-librarian-account">Prompt 42c — UC10 Sơ đồ Sequence: Sửa thông tin tài khoản thủ thư</h2>
+<pre><code>Draw a sequence diagram for the &quot;Edit librarian account&quot; flow of use case &quot;UC10 — Quản lý tài khoản thủ thư&quot; of the university library management system.
+
+Mandatory requirements:
+- Exactly 5 lifelines in order from left to right; do NOT draw any extra lifeline.
+- On every message arrow write the full function name with parameters; do not write generic descriptions. Backend steps follow the pattern &quot;Hệ thống: ServiceName.functionName(params)&quot;.
+
+Lifelines (exactly 5, in order from left to right):
+1. Actor (Admin)
+2. Giao diện (AccountsPage)
+3. Form (edit-account form: current info)
+4. Hệ thống (backend: AccountController + AccountService + UserRepository)
+5. CSDL (MySQL)
+
+Message flow:
+1. Actor clicks &quot;Sửa&quot; on a row → Giao diện shows the form with the current info.
+2. Actor edits the info, clicks &quot;Lưu&quot; → Form: submitForm().
+3. Form → Hệ thống: AccountController.updateLibrarian(id, thongTin).
+4. Hệ thống: AccountService.updateLibrarian(id, thongTin) — check for a duplicate username / phone number or email wrong format or duplicate, then update the account.
+5. alt [Hợp lệ]: Hệ thống returns the updated account; Giao diện updates the list and shows &quot;Đã cập nhật&quot;.
+6. alt [Lỗi]: Hệ thống returns the error (duplicate username / phone number / email wrong format or duplicate); Giao diện updates the list and shows the error.
+</code></pre>
+<p>PlantUML:</p>
+<pre><code class="language-plantuml">@startuml UC10_Sequence_Edit_Librarian_Account
+actor &quot;Admin&quot; as Actor
+participant &quot;AccountsPage&quot; as GiaoDien
+participant &quot;Form&quot; as Form
+participant &quot;Hệ thống&quot; as HeThong
+database &quot;MySQL&quot; as CSDL
+Actor -&gt; GiaoDien : Bấm &quot;Sửa&quot; trên 1 dòng
+GiaoDien -&gt; GiaoDien : Hiển thị form với thông tin hiện tại
+Actor -&gt; Form : Sửa thông tin, bấm Lưu
+Form -&gt; HeThong : submitForm()
+HeThong -&gt; HeThong : updateLibrarian(id, thongTin)
+HeThong -&gt; CSDL : Kiểm tra trùng tên đăng nhập / SĐT / email, cập nhật tài khoản
+alt Hợp lệ
+  CSDL --&gt; HeThong : Trả về kết quả
+  HeThong --&gt; GiaoDien : Trả về tài khoản đã cập nhật
+  GiaoDien -&gt; GiaoDien : Cập nhật danh sách
+  GiaoDien -&gt; Actor : Hiển thị &quot;Đã cập nhật&quot;
+else Lỗi
+  CSDL --&gt; HeThong : Trả về kết quả
+  HeThong --&gt; GiaoDien : Trả về lỗi (trùng tên đăng nhập / SĐT / email sai định dạng hoặc trùng)
+  GiaoDien -&gt; GiaoDien : Cập nhật danh sách
+  GiaoDien -&gt; Actor : Hiển thị lỗi
+end
+@enduml
+</code></pre>
+<hr />
+<h2 id="prompt-42d-uc10-sequence-delete-librarian-account">Prompt 42d — UC10 Sơ đồ Sequence: Xóa tài khoản thủ thư</h2>
+<pre><code>Draw a sequence diagram for the &quot;Delete librarian account&quot; flow of use case &quot;UC10 — Quản lý tài khoản thủ thư&quot; of the university library management system.
+
+Mandatory requirements:
+- Exactly 5 lifelines in order from left to right; do NOT draw any extra lifeline.
+- On every message arrow write the full function name with parameters; do not write generic descriptions. Backend steps follow the pattern &quot;Hệ thống: ServiceName.functionName(params)&quot;.
+
+Lifelines (exactly 5, in order from left to right):
+1. Actor (Admin)
+2. Giao diện (AccountsPage)
+3. Form (delete-confirm dialog)
+4. Hệ thống (backend: AccountController + AccountService + UserRepository)
+5. CSDL (MySQL)
+
+Message flow:
+1. Actor clicks &quot;Xóa&quot; on a row → Giao diện asks for confirmation.
+2. Actor confirms → Form: confirmDelete().
+3. Form → Hệ thống: AccountController.deleteAccount(id).
+4. Hệ thống: AccountService.deleteAccount(id) — delete the account from the CSDL (cannot delete your own account; cannot delete the last admin).
+5. Hệ thống returns the result; Giao diện updates the list and shows &quot;Đã xóa tài khoản&quot;.
+</code></pre>
+<p>PlantUML:</p>
+<pre><code class="language-plantuml">@startuml UC10_Sequence_Delete_Librarian_Account
+actor &quot;Admin&quot; as Actor
+participant &quot;AccountsPage&quot; as GiaoDien
+participant &quot;Form&quot; as Form
+participant &quot;Hệ thống&quot; as HeThong
+database &quot;MySQL&quot; as CSDL
+Actor -&gt; GiaoDien : Bấm &quot;Xóa&quot; trên 1 dòng
+GiaoDien -&gt; GiaoDien : Hỏi xác nhận xóa
+Actor -&gt; Form : Xác nhận xóa
+Form -&gt; HeThong : confirmDelete()
+HeThong -&gt; HeThong : deleteAccount(id)
+HeThong -&gt; CSDL : delete()
+CSDL --&gt; HeThong : Trả về kết quả
+HeThong --&gt; GiaoDien : Trả về &quot;Đã xóa tài khoản&quot;
+GiaoDien -&gt; GiaoDien : Cập nhật danh sách
+GiaoDien -&gt; Actor : Hiển thị &quot;Đã xóa tài khoản&quot;
+@enduml
+</code></pre>
+<hr />
+<h2 id="prompt-42e-uc10-sequence-lock-unlock-librarian-account">Prompt 42e — UC10 Sơ đồ Sequence: Khóa/Mở khóa tài khoản thủ thư</h2>
+<pre><code>Draw a sequence diagram for the &quot;Lock/Unlock librarian account&quot; flow of use case &quot;UC10 — Quản lý tài khoản thủ thư&quot; of the university library management system.
+
+Mandatory requirements:
+- Exactly 5 lifelines in order from left to right; do NOT draw any extra lifeline.
+- On every message arrow write the full function name with parameters; do not write generic descriptions. Backend steps follow the pattern &quot;Hệ thống: ServiceName.functionName(params)&quot;.
+
+Lifelines (exactly 5, in order from left to right):
+1. Actor (Admin)
+2. Giao diện (AccountsPage)
+3. Form (account table row)
+4. Hệ thống (backend: AccountController + AccountService + UserRepository)
+5. CSDL (MySQL)
+
+Message flow:
+1. Actor clicks the lock/unlock button on a row → Form: toggleActive().
+2. Form → Hệ thống: AccountController.setAccountActive(id, active).
+3. Hệ thống: AccountService.setAccountActive(id, active) — toggle the status (active → locked; locked → active).
+4. CSDL returns the updated account to the Hệ thống; the Hệ thống returns it to the Giao diện.
+5. Giao diện updates the list and shows the result (unlock is only used when the account is currently locked).
+</code></pre>
+<p>PlantUML:</p>
+<pre><code class="language-plantuml">@startuml UC10_Sequence_Lock_Unlock_Librarian_Account
+actor &quot;Admin&quot; as Actor
+participant &quot;AccountsPage&quot; as GiaoDien
+participant &quot;Form&quot; as Form
+participant &quot;Hệ thống&quot; as HeThong
+database &quot;MySQL&quot; as CSDL
+Actor -&gt; Form : Bấm nút khóa/mở trên 1 dòng
+Form -&gt; HeThong : toggleActive()
+HeThong -&gt; HeThong : setAccountActive(id, active)
+HeThong -&gt; CSDL : Đổi trạng thái (đang hoạt động → bị khóa; đang bị khóa → mở khóa)
+CSDL --&gt; HeThong : Trả về kết quả
+HeThong --&gt; GiaoDien : Trả về tài khoản đã đổi trạng thái
+GiaoDien -&gt; GiaoDien : Cập nhật danh sách
+GiaoDien -&gt; Actor : Hiển thị kết quả (Mở khóa chỉ dùng khi tài khoản đang bị khóa)
 @enduml
 </code></pre>
 <hr />
