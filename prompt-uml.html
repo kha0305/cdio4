@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Prompt UML — 85 prompt cho Visual Paradigm — Tài liệu CDIO 4</title>
+<title>Prompt UML — 91 prompt cho Visual Paradigm — Tài liệu CDIO 4</title>
 <meta name="description" content="Tài liệu đồ án CDIO 4 — Website Quản lý Thư viện Đại học: conceive, phân tích thiết kế, prompt UML, kiểm thử, SQL.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>B</text></svg>">
 <link rel="stylesheet" href="style.css?v=9">
@@ -19,7 +19,7 @@
 <div class="side-label">Tài liệu</div>
 <nav class="doc-nav">
 <a href="index.html">Mục lục tổng</a>
-<div class="nav-group">Thiết kế &amp; phân tích</div><a href="conceive.html">Conceive</a><a href="ho-so-thiet-ke.html">Hồ sơ phân tích &amp; thiết kế</a><a href="prompt-uml.html" class="active">Prompt UML (85 prompt)</a><a href="phan-ra.html">Phân rã</a><a href="luong-hoat-dong.html">Luồng hoạt động</a><div class="nav-group">Kiểm thử</div><a href="kich-ban-kiem-thu.html">Kịch bản kiểm thử</a><div class="nav-group">Dữ liệu</div><a href="du-lieu-sql.html">SQL reset CSDL</a><div class="nav-group">Tiến độ</div><a href="tien-do.html">Tiến độ</a><a href="phan-cong.html">Phân công</a>
+<div class="nav-group">Thiết kế &amp; phân tích</div><a href="conceive.html">Conceive</a><a href="ho-so-thiet-ke.html">Hồ sơ phân tích &amp; thiết kế</a><a href="prompt-uml.html" class="active">Prompt UML (91 prompt)</a><a href="phan-ra.html">Phân rã</a><a href="luong-hoat-dong.html">Luồng hoạt động</a><div class="nav-group">Kiểm thử</div><a href="kich-ban-kiem-thu.html">Kịch bản kiểm thử</a><div class="nav-group">Dữ liệu</div><a href="du-lieu-sql.html">SQL reset CSDL</a><div class="nav-group">Tiến độ</div><a href="tien-do.html">Tiến độ</a><a href="phan-cong.html">Phân công</a>
 </nav>
 <div class="side-label">Trong trang này</div>
 <nav class="toc">
@@ -45,10 +45,16 @@
 <a href="#prompt-18c-uc02-sequence-delete-book" class="toc-prompt">Prompt 18c — UC02 Sơ đồ Sequence: Xóa sách</a>
 <a href="#prompt-18d-uc02-sequence-search-book" class="toc-prompt">Prompt 18d — UC02 Sơ đồ Sequence: Tìm kiếm sách</a>
 <a href="#prompt-19-uc02-analysis-class" class="toc-prompt">Prompt 19 — UC02 Sơ đồ Class: Quản lý sách</a>
-<a href="#uc03-quan-ly-doc-gia-4-prompt" class="toc-group">UC03 — Quản lý độc giả (4 prompt)</a>
+<a href="#uc03-quan-ly-doc-gia-10-prompt" class="toc-group">UC03 — Quản lý độc giả (10 prompt)</a>
 <a href="#prompt-4-uc03-use-case-diagram-reader-management" class="toc-prompt">Prompt 4 — UC03 Sơ đồ Use Case: Quản lý độc giả</a>
-<a href="#prompt-20-uc03-activity-reader-management" class="toc-prompt">Prompt 20 — UC03 Sơ đồ Activity: Quản lý độc giả</a>
+<a href="#prompt-20-uc03-activity-reader-management" class="toc-prompt">Prompt 20 — UC03 Sơ đồ Activity: Thêm độc giả</a>
+<a href="#prompt-20b-uc03-activity-edit-reader" class="toc-prompt">Prompt 20b — UC03 Sơ đồ Activity: Sửa độc giả</a>
+<a href="#prompt-20c-uc03-activity-delete-reader" class="toc-prompt">Prompt 20c — UC03 Sơ đồ Activity: Xóa độc giả</a>
+<a href="#prompt-20d-uc03-activity-lock-unlock-reader" class="toc-prompt">Prompt 20d — UC03 Sơ đồ Activity: Khóa/Mở khóa độc giả</a>
 <a href="#prompt-21-uc03-sequence-add-reader" class="toc-prompt">Prompt 21 — UC03 Sơ đồ Sequence: Thêm độc giả</a>
+<a href="#prompt-21b-uc03-sequence-edit-reader" class="toc-prompt">Prompt 21b — UC03 Sơ đồ Sequence: Sửa độc giả</a>
+<a href="#prompt-21c-uc03-sequence-delete-reader" class="toc-prompt">Prompt 21c — UC03 Sơ đồ Sequence: Xóa độc giả</a>
+<a href="#prompt-21d-uc03-sequence-lock-unlock-reader" class="toc-prompt">Prompt 21d — UC03 Sơ đồ Sequence: Khóa/Mở khóa độc giả</a>
 <a href="#prompt-22-uc03-analysis-class" class="toc-prompt">Prompt 22 — UC03 Sơ đồ Class: Quản lý độc giả</a>
 <a href="#uc04-lap-phieu-muon-sach-4-prompt" class="toc-group">UC04 — Lập phiếu mượn sách (4 prompt)</a>
 <a href="#prompt-5-uc04-so-do-use-case-muon-sach" class="toc-prompt">Prompt 5 — UC04 Sơ đồ Use Case: Mượn sách</a>
@@ -137,10 +143,10 @@
 </aside>
 <div class="backdrop" id="backdrop"></div>
 <main class="content">
-<h1>Prompt UML — 85 prompt cho Visual Paradigm</h1>
+<h1>Prompt UML — 91 prompt cho Visual Paradigm</h1>
 <p class="meta">Đồ án Website Quản lý Thư viện Đại học &middot; Cập nhật lần cuối: 02/12/2026</p>
 <h1>UML PROMPT SET — University Library Management Web App</h1>
-<p>85 prompts; each prompt generates exactly 1 diagram in Visual Paradigm AI.
+<p>91 prompts; each prompt generates exactly 1 diagram in Visual Paradigm AI.
 Select the diagram type stated in the prompt title before pasting.</p>
 <h2 id="mandatory-drawing-conventions-apply-to-every-prompt">MANDATORY DRAWING CONVENTIONS (apply to every prompt)</h2>
 <h3 id="sequence-diagram-exactly-5-lifelines">Sequence diagram — exactly 5 lifelines</h3>
@@ -975,7 +981,7 @@ Category &quot;1&quot; -- &quot;*&quot; Book
 @enduml
 </code></pre>
 <hr />
-<h2 id="uc03-quan-ly-doc-gia-4-prompt">UC03 — Quản lý độc giả (4 prompt)</h2><p>Các prompt của UC03, giữ nguyên thứ tự Use Case → Activity → Sequence → Class.</p><h2 id="prompt-4-uc03-use-case-diagram-reader-management">Prompt 4 — UC03 Sơ đồ Use Case: Quản lý độc giả</h2>
+<h2 id="uc03-quan-ly-doc-gia-10-prompt">UC03 — Quản lý độc giả (10 prompt)</h2><p>Các prompt của UC03, giữ nguyên thứ tự Use Case → Activity → Sequence → Class.</p><h2 id="prompt-4-uc03-use-case-diagram-reader-management">Prompt 4 — UC03 Sơ đồ Use Case: Quản lý độc giả</h2>
 <pre><code>Create exactly 1 Use Case Diagram. Actor: Thủ thư. A single use case: &quot;UC03 Quản lý độc giả&quot;. Draw the association Thủ thư — UC03. Add a note: &quot;Includes: add (default password 123456), edit, delete, search&quot;. Do not add any other use case.
 </code></pre>
 <p>PlantUML:</p>
@@ -989,11 +995,11 @@ ThuThu --&gt; UC03
 @enduml
 </code></pre>
 <hr />
-<h2 id="prompt-20-uc03-activity-reader-management">Prompt 20 — UC03 Sơ đồ Activity: Quản lý độc giả</h2>
-<pre><code>Draw an activity diagram for use case &quot;UC03 — Quản lý độc giả&quot; of the university library management system.
+<h2 id="prompt-20-uc03-activity-reader-management">Prompt 20 — UC03 Sơ đồ Activity: Thêm độc giả</h2>
+<pre><code>Draw an activity diagram for the &quot;Add reader&quot; flow of use case &quot;UC03 — Quản lý độc giả&quot; of the university library management system.
 
 Mandatory requirement: use exactly 4 swimlanes: Actor | Giao diện | Hệ thống | CSDL. Every activity and decision node must be placed in the correct lane (write the lane name in square brackets at the start of each step).
-- Actor: user actions (clicking buttons, entering data, scanning QR codes).
+- Actor: user actions (clicking buttons, entering data).
 - Giao diện: rendering pages/forms/notifications, navigation.
 - Hệ thống: data validation, business logic, code generation, calculations.
 - CSDL: all data read/write operations (state the table explicitly).
@@ -1001,63 +1007,186 @@ Mandatory requirement: use exactly 4 swimlanes: Actor | Giao diện | Hệ thố
 Actor(s): Thủ thư.
 
 Activity flow:
-- [Actor] Start point: Thủ thư opens the Reader Management page.
-- [Actor] Decision node: Choose an action?
-  - Branch &quot;Add reader&quot;: [Actor] enter full name (required), student code, phone, username (required) into the form.
-    - [Hệ thống] Decision node: Does the username already exist in the CSDL?
-      - Branch Yes: [Giao diện] show &quot;Tên đăng nhập đã được sử dụng&quot;, go to the end point.
-      - Branch No: [Hệ thống] hash the default password &quot;123456&quot; with bcrypt; [CSDL] INSERT table users (role = 'reader', active = 1); [Giao diện] report success along with the default password for the librarian to hand to the reader, go to the end point.
-  - Branch &quot;Edit reader&quot;: [Actor] select a reader, edit full name/student code/phone (username cannot change); [CSDL] UPDATE table users; [Giao diện] report success, go to the end point.
-  - Branch &quot;Delete reader&quot;:
-    - [Hệ thống] Decision node: Does the reader still have unreturned loans (loans.status = 'borrowing')?
-      - Branch Yes: [Giao diện] show &quot;Độc giả còn N cuốn chưa trả, không thể xóa&quot;, go to the end point.
-      - Branch No: [CSDL] DELETE table users; [Giao diện] report success, go to the end point.
+- [Actor] Start point: Thủ thư opens the &quot;Quản lý độc giả&quot; page and clicks &quot;Thêm bạn đọc mới&quot;.
+- [Giao diện] Show the add-reader form.
+- [Actor] Enter full name, username (both required), MSSV, phone, email, then click &quot;Lưu hồ sơ&quot;.
+- [Hệ thống] Decision node: Is the data valid? (full name and username not empty; username not yet in the CSDL)
+  - Branch No: [Giao diện] show the data error; [Actor] re-enter the info (back to the form).
+  - Branch Yes: [Hệ thống] create the account (default password &quot;123456&quot;, status active); [CSDL] INSERT table users (role = 'reader', active = 1); [Giao diện] show &quot;Đã thêm bạn đọc ... thành công (mật khẩu mặc định: 123456)&quot;.
+- End point.
 </code></pre>
 <p>PlantUML:</p>
-<pre><code class="language-plantuml">@startuml UC03_Activity_Reader_Management
+<pre><code class="language-plantuml">@startuml UC03_Activity_Add_Reader
 |Actor|
 start
-:Thủ thư mở trang Quản lý độc giả;
-if (Chọn hành động nào?) then (Thêm độc giả)
-  :Nhập họ tên (bắt buộc), mã sinh viên, số điện thoại, tên đăng nhập (bắt buộc) vào form;
-  |Hệ thống|
-  if (Tên đăng nhập đã tồn tại trong CSDL?) then (có)
-    |Giao diện|
-    :Hiển thị thông báo Tên đăng nhập đã được sử dụng;
-    stop
-  else (không)
-  endif
-  |Hệ thống|
-  :Hash mật khẩu mặc định 123456 bằng bcrypt;
+:Mở trang Quản lý độc giả;
+:Bấm &quot;Thêm bạn đọc mới&quot;;
+|Giao diện|
+:Hiển thị form thêm;
+|Actor|
+:Nhập họ tên, tên đăng nhập (bắt buộc), MSSV, SĐT, email;
+:Bấm &quot;Lưu hồ sơ&quot;;
+|Hệ thống|
+if (Dữ liệu hợp lệ?) then (có)
+  :Tạo tài khoản (mật khẩu mặc định 123456, trạng thái đang hoạt động);
   |CSDL|
   :INSERT bảng users (role bằng reader, active bằng 1);
   |Giao diện|
-  :Báo thành công kèm mật khẩu mặc định để thủ thư đưa cho độc giả;
-elseif (Sửa độc giả) then
-  :Chọn một độc giả, sửa họ tên, mã sinh viên, số điện thoại (tên đăng nhập không đổi);
-  |CSDL|
-  :UPDATE bảng users;
+  :Hiển thị &quot;Đã thêm bạn đọc ... thành công (mật khẩu mặc định: 123456).&quot;;
+else (không)
   |Giao diện|
-  :Báo thành công;
-elseif (Xóa độc giả) then
-  |Hệ thống|
-  if (Độc giả còn phiếu chưa trả (loans.status bằng borrowing)?) then (có)
-    |Giao diện|
-    :Hiển thị thông báo Độc giả còn N cuốn chưa trả, không thể xóa;
-    stop
-  else (không)
-  endif
-  |CSDL|
-  :DELETE bảng users;
-  |Giao diện|
-  :Báo thành công;
+  :Thông báo lỗi dữ liệu;
+  |Actor|
+  :Nhập lại thông tin;
 endif
 stop
 @enduml
 </code></pre>
 <hr />
+<h2 id="prompt-20b-uc03-activity-edit-reader">Prompt 20b — UC03 Sơ đồ Activity: Sửa độc giả</h2>
+<pre><code>Draw an activity diagram for the &quot;Edit reader&quot; flow of use case &quot;UC03 — Quản lý độc giả&quot; of the university library management system.
+
+Mandatory requirement: use exactly 4 swimlanes: Actor | Giao diện | Hệ thống | CSDL. Every activity and decision node must be placed in the correct lane (write the lane name in square brackets at the start of each step).
+- Actor: user actions (clicking buttons, entering data).
+- Giao diện: rendering pages/forms/notifications, navigation.
+- Hệ thống: data validation, business logic, code generation, calculations.
+- CSDL: all data read/write operations (state the table explicitly).
+
+Actor(s): Thủ thư.
+
+Activity flow:
+- [Actor] Start point: Thủ thư opens the &quot;Quản lý độc giả&quot; page and clicks &quot;Sửa&quot; on a reader row.
+- [Giao diện] Show the form with the current info (username is locked, cannot be edited).
+- [Actor] Edit full name, student code, phone, email, then click &quot;Lưu&quot;.
+- [Hệ thống] Decision node: Is the full name empty?
+  - Branch Yes: [Giao diện] show &quot;Họ tên không được để trống&quot;; [Actor] re-enter the full name (back to the form).
+  - Branch No: [Hệ thống] update the reader (username never changes); [CSDL] UPDATE table users; [Giao diện] show &quot;Đã cập nhật thông tin bạn đọc ...&quot;.
+- End point.
+</code></pre>
+<p>PlantUML:</p>
+<pre><code class="language-plantuml">@startuml UC03_Activity_Edit_Reader
+|Actor|
+start
+:Mở trang Quản lý độc giả;
+:Bấm &quot;Sửa&quot; trên 1 dòng độc giả;
+|Giao diện|
+:Hiển thị form với thông tin hiện tại;
+|Actor|
+:Sửa họ tên, mã SV, SĐT, email (tên đăng nhập bị khóa, không sửa được);
+:Bấm Lưu;
+|Hệ thống|
+if (Họ tên bị để trống?) then (có)
+  |Giao diện|
+  :Thông báo lỗi họ tên không được để trống;
+  |Actor|
+  :Nhập lại họ tên;
+else (không)
+  |Hệ thống|
+  :Cập nhật độc giả (không đổi tên đăng nhập);
+  |CSDL|
+  :UPDATE bảng users;
+  |Giao diện|
+  :Hiển thị &quot;Đã cập nhật thông tin bạn đọc ...&quot;;
+endif
+stop
+@enduml
+</code></pre>
+<hr />
+<h2 id="prompt-20c-uc03-activity-delete-reader">Prompt 20c — UC03 Sơ đồ Activity: Xóa độc giả</h2>
+<pre><code>Draw an activity diagram for the &quot;Delete reader&quot; flow of use case &quot;UC03 — Quản lý độc giả&quot; of the university library management system.
+
+Mandatory requirement: use exactly 4 swimlanes: Actor | Giao diện | Hệ thống | CSDL. Every activity and decision node must be placed in the correct lane (write the lane name in square brackets at the start of each step).
+- Actor: user actions (clicking buttons, entering data).
+- Giao diện: rendering pages/forms/notifications, navigation.
+- Hệ thống: data validation, business logic, code generation, calculations.
+- CSDL: all data read/write operations (state the table explicitly).
+
+Actor(s): Thủ thư.
+
+Activity flow:
+- [Actor] Start point: Thủ thư opens the &quot;Quản lý độc giả&quot; page and clicks &quot;Xóa&quot; on a reader row.
+- [Giao diện] Ask for confirmation.
+- [Actor] Choose &quot;Xóa vĩnh viễn&quot;.
+- [Hệ thống] Decision node: Does the reader still have unreturned books?
+  - Branch Yes: [Giao diện] show &quot;Độc giả còn X cuốn chưa trả, không thể xóa&quot;; [Giao diện] show the unchanged reader list.
+  - Branch No: [Hệ thống] delete the reader; [CSDL] DELETE table users; [Giao diện] show &quot;Đã xóa bạn đọc ...&quot; and the updated reader list.
+- End point.
+</code></pre>
+<p>PlantUML:</p>
+<pre><code class="language-plantuml">@startuml UC03_Activity_Delete_Reader
+|Actor|
+start
+:Mở trang Quản lý độc giả;
+:Bấm &quot;Xóa&quot; trên 1 dòng;
+|Giao diện|
+:Hỏi xác nhận xóa;
+|Actor|
+:Chọn &quot;Xóa vĩnh viễn&quot;;
+|Hệ thống|
+if (Không còn phiếu đang mượn?) then (đúng)
+  :Xóa độc giả;
+  |CSDL|
+  :DELETE bảng users;
+  |Giao diện|
+  :Hiển thị &quot;Đã xóa bạn đọc ...&quot;;
+  :Hiển thị danh sách độc giả cập nhật;
+else (sai)
+  |Giao diện|
+  :Thông báo không thể xóa (độc giả còn sách chưa trả);
+  :Hiển thị danh sách độc giả;
+endif
+stop
+@enduml
+</code></pre>
+<hr />
+<h2 id="prompt-20d-uc03-activity-lock-unlock-reader">Prompt 20d — UC03 Sơ đồ Activity: Khóa/Mở khóa độc giả</h2>
+<pre><code>Draw an activity diagram for the &quot;Lock/Unlock reader card&quot; flow of use case &quot;UC03 — Quản lý độc giả&quot; of the university library management system.
+
+Mandatory requirement: use exactly 4 swimlanes: Actor | Giao diện | Hệ thống | CSDL. Every activity and decision node must be placed in the correct lane (write the lane name in square brackets at the start of each step).
+- Actor: user actions (clicking buttons, entering data).
+- Giao diện: rendering pages/forms/notifications, navigation.
+- Hệ thống: data validation, business logic, code generation, calculations.
+- CSDL: all data read/write operations (state the table explicitly).
+
+Actor(s): Thủ thư.
+
+Activity flow:
+- [Actor] Start point: Thủ thư opens the &quot;Quản lý độc giả&quot; page and clicks the lock/unlock button (lock icon) on a reader row.
+- [Giao diện] Show the reader list with statuses (&quot;Hoạt động&quot; / &quot;Bị khóa&quot;).
+- [Hệ thống] Toggle the reader status (no loan check): active → locked, locked → active; [CSDL] UPDATE table users SET active.
+- [Giao diện] Show the result: &quot;Đã tạm khóa thẻ của bạn đọc ...&quot; or &quot;Đã kích hoạt thẻ của bạn đọc ...&quot;, and refresh the list with the new status.
+- End point.
+</code></pre>
+<p>PlantUML:</p>
+<pre><code class="language-plantuml">@startuml UC03_Activity_Lock_Unlock_Reader
+|Actor|
+start
+:Chọn &quot;Quản lý độc giả&quot;;
+:Mở trang Quản lý độc giả;
+:Chọn nút khóa/mở khóa (icon ổ khóa) trên một dòng độc giả;
+|Giao diện|
+:Hiển thị danh sách độc giả (trạng thái &quot;Hoạt động&quot; / &quot;Bị khóa&quot;);
+|Hệ thống|
+:Đảo trạng thái của độc giả được chọn;
+if (Trạng thái hiện tại?) then (Đang hoạt động)
+  :Chuyển sang &quot;Bị khóa&quot;;
+else (Đang bị khóa)
+  :Chuyển sang &quot;Hoạt động&quot; (mở khóa);
+endif
+:Đổi trạng thái độc giả;
+|CSDL|
+:UPDATE bảng users SET active;
+|Hệ thống|
+:Cập nhật trạng thái độc giả;
+|Giao diện|
+:Hiển thị &quot;Đã tạm khóa thẻ của bạn đọc ...&quot; hoặc &quot;Đã kích hoạt thẻ của bạn đọc ...&quot;;
+:Hiển thị lại danh sách với trạng thái mới;
+stop
+@enduml
+</code></pre>
+<hr />
 <h2 id="prompt-21-uc03-sequence-add-reader">Prompt 21 — UC03 Sơ đồ Sequence: Thêm độc giả</h2>
-<pre><code>Draw a sequence diagram for the &quot;Add reader&quot; function (UC03) of the university library management system.
+<pre><code>Draw a sequence diagram for the &quot;Add reader&quot; flow (UC03) of the university library management system.
 
 Mandatory requirements:
 - Exactly 5 lifelines in order from left to right; do NOT draw any extra lifeline.
@@ -1066,40 +1195,181 @@ Mandatory requirements:
 Lifelines (exactly 5, in order from left to right):
 1. Actor (Thủ thư)
 2. Giao diện (ReaderPage)
-3. Form (add-reader form: full name/student code/phone/username)
+3. Form (add-reader form: full name/username/MSSV/phone/email)
 4. Hệ thống (backend: ReaderController + UserService + UserRepository)
 5. CSDL (MySQL)
 
 Message flow:
-1. Actor enters the information into the Form, clicks &quot;Lưu&quot; → Giao diện.
-2. Giao diện → Form: get the entered data.
-3. Giao diện → Hệ thống: ReaderController.createReader(data).
-4. Hệ thống: UserService.createReader(data) → CSDL: SELECT table users WHERE username = ? (UserRepository.findByUsername). If it already exists: return the error &quot;Tên đăng nhập đã được sử dụng&quot;, end the flow.
-5. Hệ thống: hash the default password &quot;123456&quot; with bcrypt, create User(role = 'reader', active = 1).
-6. Hệ thống → CSDL: INSERT table users (UserRepository.save).
-7. The User object is returned to Giao diện; Giao diện shows a success message along with the default password for the librarian to hand to the reader.
+1. Actor clicks &quot;Thêm bạn đọc mới&quot; → Giao diện shows the add form.
+2. Actor enters full name, username (both required), MSSV, phone, email, clicks &quot;Lưu hồ sơ&quot; → Form: submitForm().
+3. Form → Hệ thống: ReaderController.createReader(thongTin).
+4. Hệ thống: UserService.createReader(thongTin) — check full name and username are not empty and the username is not taken; save the new reader (default password &quot;123456&quot;, status active).
+5. alt [Hợp lệ]: Hệ thống returns the new reader; Giao diện updates the list and shows &quot;Đã thêm bạn đọc ... thành công (mật khẩu mặc định: 123456)&quot;.
+6. alt [Lỗi]: Hệ thống returns the error (missing full name / missing username / username already used); Giao diện keeps the form and shows the error.
 </code></pre>
 <p>PlantUML:</p>
 <pre><code class="language-plantuml">@startuml UC03_Sequence_Add_Reader
 actor &quot;Thủ thư&quot; as Actor
 participant &quot;ReaderPage&quot; as GiaoDien
-participant &quot;Form thêm độc giả&quot; as Form
+participant &quot;Form&quot; as Form
 participant &quot;Hệ thống&quot; as HeThong
 database &quot;MySQL&quot; as CSDL
-Actor -&gt; Form : Nhập thông tin, bấm &quot;Lưu&quot;
-Form -&gt; GiaoDien : Dữ liệu đã nhập
-GiaoDien -&gt; Form : get the entered data
-GiaoDien -&gt; HeThong : ReaderController.createReader(data)
-HeThong -&gt; HeThong : UserService.createReader(data)
-HeThong -&gt; CSDL : SELECT table users WHERE username = ? (UserRepository.findByUsername)
-alt username đã tồn tại
-  HeThong --&gt; GiaoDien : Lỗi &quot;Tên đăng nhập đã được sử dụng&quot;
-else username chưa tồn tại
-  HeThong -&gt; HeThong : Hash mật khẩu mặc định &quot;123456&quot; bằng bcrypt, tạo User(role = 'reader', active = 1)
-  HeThong -&gt; CSDL : INSERT table users (UserRepository.save)
-  HeThong --&gt; GiaoDien : User object
-  GiaoDien -&gt; GiaoDien : Hiển thị thông báo thành công kèm mật khẩu mặc định để đưa cho độc giả
+Actor -&gt; GiaoDien : Bấm &quot;Thêm bạn đọc mới&quot;
+GiaoDien -&gt; GiaoDien : Hiển thị form thêm
+Actor -&gt; Form : Nhập họ tên, tên đăng nhập (bắt buộc), MSSV, SĐT, email, bấm &quot;Lưu hồ sơ&quot;
+Form -&gt; HeThong : submitForm()
+HeThong -&gt; HeThong : createReader(thongTin)
+HeThong -&gt; CSDL : Kiểm tra họ tên và tên đăng nhập có trống không, tên đăng nhập có trùng không
+HeThong -&gt; CSDL : Lưu độc giả mới (mật khẩu mặc định 123456, trạng thái đang hoạt động)
+alt Hợp lệ
+  CSDL --&gt; HeThong : Trả về độc giả mới
+  HeThong --&gt; GiaoDien : Trả về độc giả mới
+  GiaoDien -&gt; GiaoDien : Cập nhật danh sách (nếu hợp lệ)
+  GiaoDien -&gt; Actor : Hiển thị &quot;Đã thêm bạn đọc ... thành công (mật khẩu mặc định: 123456)&quot;
+else Lỗi
+  CSDL --&gt; HeThong : Trả về kết quả kiểm tra
+  HeThong --&gt; GiaoDien : Trả về lỗi (thiếu họ tên / thiếu tên đăng nhập / tên đăng nhập đã được sử dụng)
+  GiaoDien -&gt; GiaoDien : Giữ nguyên form (nếu lỗi)
+  GiaoDien -&gt; Actor : Hiển thị lỗi
 end
+@enduml
+</code></pre>
+<hr />
+<h2 id="prompt-21b-uc03-sequence-edit-reader">Prompt 21b — UC03 Sơ đồ Sequence: Sửa độc giả</h2>
+<pre><code>Draw a sequence diagram for the &quot;Edit reader&quot; flow (UC03) of the university library management system.
+
+Mandatory requirements:
+- Exactly 5 lifelines in order from left to right; do NOT draw any extra lifeline.
+- On every message arrow write the full function name with parameters; do not write generic descriptions. Backend steps follow the pattern &quot;Hệ thống: ServiceName.functionName(params)&quot;.
+
+Lifelines (exactly 5, in order from left to right):
+1. Actor (Thủ thư)
+2. Giao diện (ReaderPage)
+3. Form (edit-reader form: current info, username locked)
+4. Hệ thống (backend: ReaderController + UserService + UserRepository)
+5. CSDL (MySQL)
+
+Message flow:
+1. Actor clicks &quot;Sửa&quot; on a row → Giao diện shows the form with the current info (username is locked, cannot be edited).
+2. Actor edits full name, student code, phone, email, clicks &quot;Lưu&quot; → Form: submitForm().
+3. Form → Hệ thống: ReaderController.updateReader(id, thongTin).
+4. Hệ thống: UserService.updateReader(id, thongTin) — check the full name is not empty, then update the reader (username never changes).
+5. alt [Hợp lệ]: Hệ thống returns the updated reader; Giao diện updates the list and shows &quot;Đã cập nhật thông tin bạn đọc ...&quot;.
+6. alt [Lỗi]: Hệ thống returns the error (full name must not be empty); Giao diện keeps the form and shows the error.
+</code></pre>
+<p>PlantUML:</p>
+<pre><code class="language-plantuml">@startuml UC03_Sequence_Edit_Reader
+actor &quot;Thủ thư&quot; as Actor
+participant &quot;ReaderPage&quot; as GiaoDien
+participant &quot;Form&quot; as Form
+participant &quot;Hệ thống&quot; as HeThong
+database &quot;MySQL&quot; as CSDL
+Actor -&gt; GiaoDien : Bấm &quot;Sửa&quot; trên 1 dòng
+GiaoDien -&gt; GiaoDien : Hiển thị form với thông tin hiện tại (tên đăng nhập bị khóa, không sửa được)
+Actor -&gt; Form : Sửa họ tên, mã SV, SĐT, email, bấm Lưu
+Form -&gt; HeThong : submitForm()
+HeThong -&gt; HeThong : updateReader(id, thongTin)
+HeThong -&gt; CSDL : Kiểm tra họ tên có trống không
+HeThong -&gt; CSDL : Cập nhật độc giả (không đổi tên đăng nhập)
+alt Hợp lệ
+  CSDL --&gt; HeThong : Trả về độc giả đã cập nhật
+  HeThong --&gt; GiaoDien : Trả về độc giả đã cập nhật
+  GiaoDien -&gt; GiaoDien : Cập nhật danh sách (nếu hợp lệ)
+  GiaoDien -&gt; Actor : Hiển thị &quot;Đã cập nhật thông tin bạn đọc ...&quot;
+else Lỗi
+  CSDL --&gt; HeThong : Trả về kết quả kiểm tra
+  HeThong --&gt; GiaoDien : Trả về lỗi (họ tên không được để trống)
+  GiaoDien -&gt; GiaoDien : Giữ nguyên form (nếu lỗi)
+  GiaoDien -&gt; Actor : Hiển thị lỗi
+end
+@enduml
+</code></pre>
+<hr />
+<h2 id="prompt-21c-uc03-sequence-delete-reader">Prompt 21c — UC03 Sơ đồ Sequence: Xóa độc giả</h2>
+<pre><code>Draw a sequence diagram for the &quot;Delete reader&quot; flow (UC03) of the university library management system.
+
+Mandatory requirements:
+- Exactly 5 lifelines in order from left to right; do NOT draw any extra lifeline.
+- On every message arrow write the full function name with parameters; do not write generic descriptions. Backend steps follow the pattern &quot;Hệ thống: ServiceName.functionName(params)&quot;.
+
+Lifelines (exactly 5, in order from left to right):
+1. Actor (Thủ thư)
+2. Giao diện (ReaderPage)
+3. Form (delete-confirm dialog)
+4. Hệ thống (backend: ReaderController + UserService + UserRepository)
+5. CSDL (MySQL)
+
+Message flow:
+1. Actor clicks &quot;Xóa&quot; on a row → Giao diện asks for confirmation.
+2. Actor confirms &quot;Xóa vĩnh viễn&quot; → Form: confirmDelete().
+3. Form → Hệ thống: ReaderController.deleteReader(id).
+4. Hệ thống: UserService.deleteReader(id) — check whether the reader still has unreturned books; if none, delete the reader.
+5. alt [Không còn sách chưa trả]: Hệ thống returns &quot;Đã xóa độc giả&quot;; Giao diện updates the list and shows &quot;Đã xóa bạn đọc ...&quot;.
+6. alt [Còn sách chưa trả]: Hệ thống returns the error &quot;Độc giả còn X cuốn chưa trả, không thể xóa&quot;; Giao diện keeps the list and shows the error.
+</code></pre>
+<p>PlantUML:</p>
+<pre><code class="language-plantuml">@startuml UC03_Sequence_Delete_Reader
+actor &quot;Thủ thư&quot; as Actor
+participant &quot;ReaderPage&quot; as GiaoDien
+participant &quot;Form&quot; as Form
+participant &quot;Hệ thống&quot; as HeThong
+database &quot;MySQL&quot; as CSDL
+Actor -&gt; GiaoDien : Bấm &quot;Xóa&quot; trên 1 dòng
+GiaoDien -&gt; GiaoDien : Hỏi xác nhận xóa
+Actor -&gt; Form : Xác nhận &quot;Xóa vĩnh viễn&quot;
+Form -&gt; HeThong : confirmDelete()
+HeThong -&gt; HeThong : deleteReader(id)
+HeThong -&gt; CSDL : Kiểm tra độc giả còn sách chưa trả không
+alt Không còn sách chưa trả
+  CSDL --&gt; HeThong : Trả về số sách chưa trả
+  HeThong --&gt; GiaoDien : Trả về &quot;Đã xóa độc giả&quot;
+  GiaoDien -&gt; GiaoDien : Cập nhật danh sách (nếu xóa được)
+  GiaoDien -&gt; Actor : Hiển thị &quot;Đã xóa bạn đọc ...&quot;
+else Còn sách chưa trả
+  CSDL --&gt; HeThong : Trả về số sách chưa trả
+  HeThong --&gt; GiaoDien : Trả về lỗi &quot;Độc giả còn X cuốn chưa trả, không thể xóa&quot;
+  GiaoDien -&gt; GiaoDien : Giữ nguyên danh sách (nếu lỗi)
+  GiaoDien -&gt; Actor : Hiển thị lỗi
+end
+@enduml
+</code></pre>
+<hr />
+<h2 id="prompt-21d-uc03-sequence-lock-unlock-reader">Prompt 21d — UC03 Sơ đồ Sequence: Khóa/Mở khóa độc giả</h2>
+<pre><code>Draw a sequence diagram for the &quot;Lock/Unlock reader card&quot; flow (UC03) of the university library management system.
+
+Mandatory requirements:
+- Exactly 5 lifelines in order from left to right; do NOT draw any extra lifeline.
+- On every message arrow write the full function name with parameters; do not write generic descriptions. Backend steps follow the pattern &quot;Hệ thống: ServiceName.functionName(params)&quot;.
+
+Lifelines (exactly 5, in order from left to right):
+1. Actor (Thủ thư)
+2. Giao diện (ReaderPage)
+3. Form (reader table row)
+4. Hệ thống (backend: ReaderController + UserService + UserRepository)
+5. CSDL (MySQL)
+
+Message flow:
+1. Actor clicks the lock/unlock button on a row → Form: toggleActive().
+2. Form → Hệ thống: ReaderController.setReaderActive(id, active).
+3. Hệ thống: UserService.setReaderActive(id, active) — toggle the status without checking loans (active → locked, locked → active).
+4. CSDL returns the result to the Hệ thống; the Hệ thống returns it to the Giao diện.
+5. Giao diện updates the list and shows &quot;Đã tạm khóa thẻ của bạn đọc ...&quot; or &quot;Đã kích hoạt thẻ của bạn đọc ...&quot;.
+</code></pre>
+<p>PlantUML:</p>
+<pre><code class="language-plantuml">@startuml UC03_Sequence_Lock_Unlock_Reader
+actor &quot;Thủ thư&quot; as Actor
+participant &quot;ReaderPage&quot; as GiaoDien
+participant &quot;Form&quot; as Form
+participant &quot;Hệ thống&quot; as HeThong
+database &quot;MySQL&quot; as CSDL
+Actor -&gt; Form : Bấm nút khóa/mở khóa trên 1 dòng
+Form -&gt; HeThong : toggleActive()
+HeThong -&gt; HeThong : setReaderActive(id, active)
+HeThong -&gt; CSDL : Đổi trạng thái (không kiểm tra phiếu mượn)
+CSDL --&gt; HeThong : Trả về kết quả
+HeThong --&gt; GiaoDien : Trả về kết quả
+GiaoDien -&gt; GiaoDien : Cập nhật danh sách
+GiaoDien -&gt; Actor : Hiển thị &quot;Đã tạm khóa thẻ của bạn đọc ...&quot; hoặc &quot;Đã kích hoạt thẻ của bạn đọc ...&quot;
 @enduml
 </code></pre>
 <hr />
