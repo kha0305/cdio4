@@ -144,7 +144,7 @@
 <div class="backdrop" id="backdrop"></div>
 <main class="content">
 <h1>Prompt UML — 91 prompt cho Visual Paradigm</h1>
-<p class="meta">Đồ án Website Quản lý Thư viện Đại học &middot; Cập nhật lần cuối: 02/12/2026</p>
+<p class="meta">Đồ án Website Quản lý Thư viện Đại học &middot; Cập nhật lần cuối: 03/12/2026</p>
 <h1>UML PROMPT SET — University Library Management Web App</h1>
 <p>91 prompts; each prompt generates exactly 1 diagram in Visual Paradigm AI.
 Select the diagram type stated in the prompt title before pasting.</p>
@@ -298,7 +298,7 @@ DocGia --&gt; UC01
 <pre><code>Draw an activity diagram for use case &quot;UC01 — Đăng nhập&quot; (login only, registration is the separate use case UC19) of the university library management system.
 
 Mandatory requirement: use exactly 4 swimlanes: Actor | Giao diện | Hệ thống | CSDL. Every activity and decision node must be placed in the correct lane (write the lane name in square brackets at the start of each step).
-- Actor: user actions (clicking buttons, entering data, scanning QR codes).
+- Actor: user actions (clicking buttons, entering data).
 - Giao diện: rendering pages/forms/notifications, navigation.
 - Hệ thống: data validation, business logic, code generation, calculations.
 - CSDL: all data read/write operations (state the table explicitly).
@@ -307,50 +307,55 @@ Actor(s): User (Admin, Thủ thư, Độc giả).
 
 Activity flow:
 - [Actor] Start point: The user opens the login page.
-- [Actor] Enter username and password, click &quot;Đăng nhập&quot;. (Note: login does NOT validate the password format.)
-- [Hệ thống] Decision node: Correct username and password? (look up the user by username in the CSDL, compare the bcrypt hash)
+- [Giao diện] Show the login form.
+- [Actor] Enter username and password, click &quot;Đăng nhập&quot;.
+- [Hệ thống] Receive the login info; [CSDL] look up the account by username.
+- [Hệ thống] Decision node: Does the account exist and is the password correct?
   - Branch No: [Giao diện] show &quot;Sai tên đăng nhập hoặc mật khẩu&quot;, go to the end point.
   - Branch Yes: continue.
-- [Hệ thống] Decision node: Is the account active (active = 1)?
-  - Branch No: [Giao diện] show &quot;Tài khoản đã bị khóa&quot;, go to the end point.
-  - Branch Yes: continue; [Hệ thống] create a JWT (expires in 8 hours).
-- [Hệ thống] Decision node: What is the account's role?
-  - admin branch: [Giao diện] navigate to the admin page.
-  - librarian branch: [Giao diện] navigate to the librarian Dashboard.
-  - reader branch: [Giao diện] navigate to the &quot;Sách của tôi&quot; page.
+- [Hệ thống] Decision node: Is the account locked?
+  - Branch Yes: [Giao diện] show &quot;Tài khoản đã bị khóa&quot;, go to the end point.
+  - Branch No: continue; [Hệ thống] determine the role (admin / librarian / reader) and issue the login token.
+- [Giao diện] Enter the main page according to the role.
+- [Actor] Use the system.
 - End point.
 </code></pre>
 <p>PlantUML:</p>
 <pre><code class="language-plantuml">@startuml UC01_Activity_Login
 |Actor|
 start
-:Người dùng mở trang đăng nhập;
-:Nhập tên đăng nhập và mật khẩu, bấm Đăng nhập;
+:Mở trang Đăng nhập;
+|Giao diện|
+:Hiển thị form đăng nhập;
+|Actor|
+:Nhập tên đăng nhập, mật khẩu;
+:Bấm &quot;Đăng nhập&quot;;
+|Giao diện|
+:Gửi thông tin đăng nhập;
 |Hệ thống|
-if (Tên đăng nhập và mật khẩu đúng?) then (không)
+:Nhận thông tin đăng nhập;
+|CSDL|
+:Tra cứu tài khoản theo tên đăng nhập;
+|Hệ thống|
+if (Tài khoản tồn tại và mật khẩu đúng?) then (không)
   |Giao diện|
-  :Hiển thị thông báo Sai tên đăng nhập hoặc mật khẩu;
+  :Báo &quot;Sai tên đăng nhập hoặc mật khẩu&quot;;
   stop
 else (có)
 endif
-if (Tài khoản đang hoạt động (active bằng 1)?) then (không)
+if (Tài khoản bị khóa?) then (có)
   |Giao diện|
-  :Hiển thị thông báo Tài khoản đã bị khóa;
+  :Báo &quot;Tài khoản đã bị khóa&quot;;
   stop
-else (có)
+else (không)
 endif
 |Hệ thống|
-:Tạo JWT (hết hạn sau 8 giờ);
-if (Vai trò của tài khoản là gì?) then (admin)
-  |Giao diện|
-  :Chuyển tới trang admin;
-elseif (librarian) then
-  |Giao diện|
-  :Chuyển tới Dashboard thủ thư;
-elseif (reader) then
-  |Giao diện|
-  :Chuyển tới trang Sách của tôi;
-endif
+:Xác định quyền (admin / thủ thư / độc giả);
+:Cấp token đăng nhập;
+|Giao diện|
+:Vào trang chính theo quyền;
+|Actor|
+:Sử dụng hệ thống;
 stop
 @enduml
 </code></pre>
@@ -370,49 +375,38 @@ Lifelines (exactly 5, in order from left to right):
 5. CSDL (MySQL)
 
 Message flow:
-1. Actor enters username/password into the Form, clicks &quot;Đăng nhập&quot; → Giao diện.
-2. Giao diện → Form: get the entered data.
-3. Giao diện → Hệ thống: AuthController.login(username, password).
-4. Hệ thống: UserService.authenticate(username, password) → CSDL: SELECT table users WHERE username = ? (UserRepository.findByUsername). If null: return the error &quot;Sai tên đăng nhập hoặc mật khẩu&quot;, end the flow.
-5. Hệ thống: bcrypt.compare(password, user.passwordHash). If wrong: return the error &quot;Sai tên đăng nhập hoặc mật khẩu&quot;, end the flow. (Login does NOT validate the password format.)
-6. Hệ thống: check user.active. If 0: return the error &quot;Tài khoản đã bị khóa&quot;, end the flow.
-7. Hệ thống: create a JWT (expires in 8 hours), return the token + role to Giao diện.
-8. Giao diện navigates by role: admin → admin page, librarian → Dashboard, reader → &quot;Sách của tôi&quot;.
+1. Actor opens the login page → Giao diện shows the login form.
+2. Actor enters username/password, clicks &quot;Đăng nhập&quot; → Form: handleSubmit().
+3. Form → Hệ thống: AuthController.authenticate(tenDangNhap, matKhau).
+4. Hệ thống: UserService.authenticate(tenDangNhap, matKhau) — check the username and password, issue the login token.
+5. alt [Hợp lệ]: Hệ thống returns the account, then the token + user info; Giao diện saves the token, navigates to the main page according to the role.
+6. alt [Sai tên đăng nhập hoặc mật khẩu]: Hệ thống returns the error &quot;Sai tên đăng nhập hoặc mật khẩu&quot;.
+7. alt [Tài khoản bị khóa]: Hệ thống returns the error &quot;Tài khoản đã bị khóa&quot;.
 </code></pre>
 <p>PlantUML:</p>
 <pre><code class="language-plantuml">@startuml UC01_Sequence_Login
 actor &quot;User&quot; as Actor
 participant &quot;LoginPage&quot; as GiaoDien
-participant &quot;Form đăng nhập&quot; as Form
+participant &quot;Form&quot; as Form
 participant &quot;Hệ thống&quot; as HeThong
 database &quot;MySQL&quot; as CSDL
-Actor -&gt; Form : Nhập username/password, bấm &quot;Đăng nhập&quot;
-Form -&gt; GiaoDien : Dữ liệu đã nhập
-GiaoDien -&gt; Form : get the entered data
-GiaoDien -&gt; HeThong : AuthController.login(username, password)
-HeThong -&gt; HeThong : UserService.authenticate(username, password)
-HeThong -&gt; CSDL : SELECT table users WHERE username = ? (UserRepository.findByUsername)
-alt user = null
-  HeThong --&gt; GiaoDien : Lỗi &quot;Sai tên đăng nhập hoặc mật khẩu&quot;
-else user found
-  HeThong -&gt; HeThong : bcrypt.compare(password, user.passwordHash)
-  alt mật khẩu sai
-    HeThong --&gt; GiaoDien : Lỗi &quot;Sai tên đăng nhập hoặc mật khẩu&quot;
-  else mật khẩu đúng
-    alt user.active = 0
-      HeThong --&gt; GiaoDien : Lỗi &quot;Tài khoản đã bị khóa&quot;
-    else user.active = 1
-      HeThong -&gt; HeThong : create a JWT (expires in 8 hours)
-      HeThong --&gt; GiaoDien : token + role
-      alt role = admin
-        GiaoDien -&gt; GiaoDien : Navigate to admin page
-      else role = librarian
-        GiaoDien -&gt; GiaoDien : Navigate to Dashboard
-      else role = reader
-        GiaoDien -&gt; GiaoDien : Navigate to &quot;Sách của tôi&quot;
-      end
-    end
-  end
+Actor -&gt; GiaoDien : Mở trang Đăng nhập
+GiaoDien -&gt; GiaoDien : Hiển thị form đăng nhập
+Actor -&gt; Form : Nhập tên đăng nhập, mật khẩu, bấm &quot;Đăng nhập&quot;
+Form -&gt; HeThong : handleSubmit()
+HeThong -&gt; HeThong : authenticate(tenDangNhap, matKhau)
+HeThong -&gt; CSDL : Kiểm tra tên đăng nhập, mật khẩu, cấp token
+alt Hợp lệ
+  CSDL --&gt; HeThong : Trả về tài khoản
+  HeThong --&gt; GiaoDien : Trả về token và thông tin người dùng
+  GiaoDien -&gt; GiaoDien : Lưu token, chuyển trang
+  GiaoDien -&gt; Actor : Vào trang chính theo quyền
+else Sai tên đăng nhập hoặc mật khẩu
+  CSDL --&gt; HeThong : Trả về lỗi &quot;Sai tên đăng nhập hoặc mật khẩu&quot;
+  HeThong --&gt; GiaoDien : Trả về lỗi &quot;Sai tên đăng nhập hoặc mật khẩu&quot;
+else Tài khoản bị khóa
+  CSDL --&gt; HeThong : Trả về lỗi &quot;Tài khoản đã bị khóa&quot;
+  HeThong --&gt; GiaoDien : Trả về lỗi &quot;Tài khoản đã bị khóa&quot;
 end
 @enduml
 </code></pre>
@@ -4547,112 +4541,105 @@ Resend --&gt; SendVerify
 <pre><code>Draw an activity diagram for use case &quot;UC19 — Đăng ký bằng email thật &amp; xác thực email&quot; of the university library management system.
 
 Mandatory requirement: use exactly 4 swimlanes: Actor | Giao diện | Hệ thống | CSDL. Every activity and decision node must be placed in the correct lane (write the lane name in square brackets at the start of each step).
-- Actor: user actions (clicking buttons, entering data, scanning QR codes).
+- Actor: user actions (clicking buttons, entering data).
 - Giao diện: rendering pages/forms/notifications, navigation.
 - Hệ thống: data validation, business logic, code generation, calculations.
 - CSDL: all data read/write operations (state the table explicitly).
 
-Actor(s): Khách (Guest), Độc giả (after registration).
+Actor(s): Khách (Guest).
 
 Activity flow:
-- [Actor] Start point: Khách opens the registration page.
-- [Actor] Enter full name, student code, phone, username, password and a real email, then submit.
-- [Hệ thống] Decision node: Is the email format valid?
-  - Branch No: [Giao diện] show &quot;Vui lòng nhập địa chỉ email hợp lệ&quot;, go to the end point.
-  - Branch Yes: continue.
-- [Hệ thống] Decision node: Does the email already exist in the CSDL?
-  - Branch Yes: [Giao diện] show a duplicate-email error (409), go to the end point.
-  - Branch No: [CSDL] INSERT table users (role = 'reader', password hashed with bcrypt, email_verified = 0); [Hệ thống] create a verification token (SHA-256 hash stored, 24-hour expiry, single use) and send the verification link via Resend (a send failure does not fail the registration); [Giao diện] report that the account was created and show the reminder banner.
-- [Actor] Click the link in the email → [Giao diện] open the Verify Email page and post the token.
-- [Hệ thống] Decision node: Is the token valid? (hash matches, not expired, not used)
-  - Branch No: [Giao diện] show &quot;link invalid or expired&quot;, go to the end point.
-  - Branch Yes: [CSDL] UPDATE table users SET email_verified = 1, UPDATE table email_tokens SET used_at = now; [Giao diện] report that the email was verified.
-- Alt flow (not verified yet): [Giao diện] the layout shows a reminder banner; [Actor] from the Profile page can change the email (resets to unverified and sends a new link) or resend the verification email (1 per minute).
+- [Actor] Start point: Khách opens the registration page and clicks &quot;Đăng ký&quot;.
+- [Giao diện] Show the registration form.
+- [Actor] Enter full name, username, email, password (student code, phone optional), then submit the info.
+- [Hệ thống] Decision node: Is the info valid? (full name, username, valid email; password at least 8 characters with uppercase, lowercase, number/special character; username and email not taken)
+  - Branch No: [Giao diện] show the matching error; [Actor] re-enter the info (back to the form).
+  - Branch Yes: [Hệ thống] create the account (email not yet verified); [CSDL] save the new account and the verification token (24-hour expiry); [Hệ thống] send the verification email; [Actor] auto-login and enter the main page, [Giao diện] show the reminder banner.
 - End point.
 </code></pre>
 <p>PlantUML:</p>
 <pre><code class="language-plantuml">@startuml UC19_Activity_DangKyVaXacThucEmail
 |Actor|
 start
-:Khách mở trang đăng ký;
-:Nhập họ tên, mã sinh viên, số điện thoại, tên đăng nhập, mật khẩu và email thật, rồi gửi;
-|Hệ thống|
-if (Định dạng email hợp lệ?) then (không)
-  |Giao diện|
-  :Hiển thị thông báo Vui lòng nhập địa chỉ email hợp lệ;
-  stop
-else (có)
-endif
-if (Email đã tồn tại trong CSDL?) then (có)
-  |Giao diện|
-  :Hiển thị lỗi trùng email (409);
-  stop
-else (không)
-endif
-|CSDL|
-:INSERT bảng users (role bằng reader, mật khẩu hash bằng bcrypt, email_verified bằng 0);
-|Hệ thống|
-:Tạo token xác thực (chỉ lưu hash SHA-256, hết hạn sau 24 giờ, dùng 1 lần) và gửi link xác thực qua Resend (gửi lỗi không làm đăng ký thất bại);
+:Mở trang Đăng ký;
+:Bấm &quot;Đăng ký&quot;;
 |Giao diện|
-:Báo tạo tài khoản thành công và hiển thị banner nhắc;
+:Hiển thị form đăng ký;
 |Actor|
-:Bấm link trong email;
-|Giao diện|
-:Mở trang Xác thực email và gửi token;
+:Nhập họ tên, tên đăng nhập, email, mật khẩu (mã SV, SĐT tùy chọn);
+:Gửi thông tin;
 |Hệ thống|
-if (Token hợp lệ?) then (không)
+if (Thông tin hợp lệ?) then (có)
+  :Tạo tài khoản (chưa xác thực email);
+  |CSDL|
+  :Lưu tài khoản mới và token xác thực (hết hạn 24 giờ);
+  |Hệ thống|
+  :Gửi email xác thực;
+  |Actor|
+  :Tự đăng nhập;
   |Giao diện|
-  :Hiển thị thông báo link không hợp lệ hoặc đã hết hạn;
-  stop
-else (có)
+  :Vào trang chính, hiện banner nhắc xác thực email;
+else (không)
+  |Giao diện|
+  :Hiển thị thông báo lỗi tương ứng;
+  |Actor|
+  :Nhập lại thông tin;
 endif
-|CSDL|
-:UPDATE bảng users SET email_verified bằng 1, UPDATE bảng email_tokens SET used_at bằng thời điểm hiện tại;
-|Giao diện|
-:Báo xác thực email thành công;
 stop
 @enduml
 </code></pre>
 <hr />
 <h2 id="prompt-uc19-sequence-diagram-uc19-xac-thuc-email">Prompt UC19 — Sơ đồ Sequence: Đăng ký bằng email thật &amp; xác thực email</h2>
-<pre><code>Draw a sequence diagram for &quot;UC19 Register with real email &amp; verify email&quot; with 5 lifelines (Reader, Giao dien, Form/Controller, He thong/Service, CSDL):
-1. Reader submits the registration form including a valid email (format checked; duplicate email -&gt; 409).
-2. UserService creates the account with email_verified = 0.
-3. EmailAccountService creates a verify_email token (SHA-256 hash stored, 24-hour expiry, single use) and sends the verification link via Resend; a send failure does not fail the registration.
-4. Reader clicks the link; the Verify Email page posts the token; EmailAccountService consumes the token and sets email_verified = 1.
-5. alt [not verified yet]: the app layout shows a reminder banner; from the Profile page the reader can change email (resets to unverified + sends a new link) or resend the verification email (1 per minute).
+<pre><code>Draw a sequence diagram for &quot;UC19 Register with real email &amp; verify email&quot; of the university library management system.
+
+Mandatory requirements:
+- Exactly 5 lifelines in order from left to right; do NOT draw any extra lifeline.
+- On every message arrow write the full function name with parameters; do not write generic descriptions. Backend steps follow the pattern &quot;Hệ thống: ServiceName.functionName(params)&quot;.
+
+Lifelines (exactly 5, in order from left to right):
+1. Actor (Khách)
+2. Giao diện (RegisterPage)
+3. Form (registration form: full name/username/email/password)
+4. Hệ thống (backend: ReaderController + UserService + EmailAccountService)
+5. CSDL (MySQL)
+
+Message flow:
+1. Actor opens the registration page → Giao diện shows the registration form.
+2. Actor enters full name, username, email, password, clicks &quot;Đăng ký&quot; → Form: handleSubmit().
+3. Form → Hệ thống: ReaderController.registerReader(thongTin).
+4. Hệ thống: UserService.registerReader(thongTin) — check the info (full name, username, valid email; strong password; username and email not taken); save the new account and the verification token (24-hour expiry).
+5. alt [Hợp lệ]: Hệ thống returns the new account; Giao diện sends the verification email and returns the token (auto-login); Giao diện saves the token, navigates to the main page and shows the reminder banner.
+6. alt [Lỗi]: Hệ thống returns the error (missing full name / missing username / invalid email / weak password / username already used / email already used); Giao diện keeps the form and shows the error.
 </code></pre>
 <p>PlantUML:</p>
-<pre><code class="language-plantuml">@startuml UC19_Sequence_XacThucEmail
-actor Reader
-participant &quot;Giao dien&quot; as GiaoDien
-participant &quot;Form/Controller&quot; as Form
-participant &quot;He thong/Service&quot; as HeThong
-database &quot;CSDL&quot; as CSDL
-Reader -&gt; GiaoDien : Submit the registration form including a valid email
-GiaoDien -&gt; Form : Submit registration data
-Form -&gt; HeThong : Check email format
-alt duplicate email
-  HeThong --&gt; GiaoDien : 409
-else email not duplicate
-  HeThong -&gt; HeThong : UserService creates the account with email_verified = 0
-  HeThong -&gt; CSDL : Create account (email_verified = 0)
-  HeThong -&gt; HeThong : EmailAccountService creates a verify_email token (SHA-256 hash stored, 24-hour expiry, single use)
-  HeThong -&gt; HeThong : Send the verification link via Resend
-  HeThong --&gt; GiaoDien : Account created
-end
-Reader -&gt; GiaoDien : Click the link
-GiaoDien -&gt; Form : Post the token (Verify Email page)
-Form -&gt; HeThong : EmailAccountService consumes the token
-HeThong -&gt; CSDL : Set email_verified = 1
-HeThong --&gt; GiaoDien : Email verified
-alt not verified yet
-  GiaoDien -&gt; GiaoDien : Layout shows a reminder banner
-  Reader -&gt; GiaoDien : From the Profile page, change email (resets to unverified + sends a new link) or resend the verification email (1 per minute)
+<pre><code class="language-plantuml">@startuml UC19_Sequence_DangKyVaXacThucEmail
+actor &quot;Khách&quot; as Actor
+participant &quot;RegisterPage&quot; as GiaoDien
+participant &quot;Form&quot; as Form
+participant &quot;Hệ thống&quot; as HeThong
+database &quot;MySQL&quot; as CSDL
+Actor -&gt; GiaoDien : Mở trang Đăng ký
+GiaoDien -&gt; GiaoDien : Hiển thị form đăng ký
+Actor -&gt; Form : Nhập họ tên, tên đăng nhập, email, mật khẩu, bấm &quot;Đăng ký&quot;
+Form -&gt; HeThong : handleSubmit()
+HeThong -&gt; HeThong : registerReader(thongTin)
+HeThong -&gt; CSDL : Kiểm tra thông tin (họ tên, tên đăng nhập, email hợp lệ; mật khẩu đủ mạnh; tên đăng nhập và email không trùng)
+HeThong -&gt; CSDL : Lưu tài khoản mới và token xác thực (hết hạn 24 giờ)
+alt Hợp lệ
+  CSDL --&gt; HeThong : Trả về tài khoản mới
+  HeThong --&gt; GiaoDien : Trả về tài khoản mới
+  GiaoDien -&gt; GiaoDien : Gửi email xác thực, trả về token (tự đăng nhập)
+  GiaoDien -&gt; GiaoDien : Lưu token, chuyển trang (nếu hợp lệ)
+  GiaoDien -&gt; Actor : Vào trang chính, hiện banner nhắc xác thực email (nếu hợp lệ) hoặc báo lỗi
+else Lỗi
+  CSDL --&gt; HeThong : Trả về kết quả kiểm tra
+  HeThong --&gt; GiaoDien : Trả về lỗi (thiếu họ tên / thiếu tên đăng nhập / email không hợp lệ / mật khẩu yếu / tên đăng nhập đã được sử dụng / email đã được sử dụng)
+  GiaoDien -&gt; GiaoDien : Giữ nguyên form (nếu lỗi)
+  GiaoDien -&gt; Actor : Hiển thị lỗi
 end
 @enduml
 </code></pre>
-
+<hr />
 <h2 id="prompt-uc19-analysis-class">Prompt UC19 — Sơ đồ Class: Đăng ký bằng email thật &amp; xác thực email</h2>
 <pre><code>Draw an analysis class diagram for use case &quot;UC19 — Đăng ký bằng email thật &amp; xác thực email&quot; of the university library management system, following the class standard: only Frm... (form), ...Controller (control) and Entity classes. Do NOT draw Service or Repository classes, and do NOT write stereotypes &lt;&lt;boundary&gt;&gt;, &lt;&lt;control&gt;&gt; or &lt;&lt;entity&gt;&gt; — the role is shown by the class name itself. Class, attribute and method names are in Vietnamese without diacritics, camelCase for attributes and methods, except entity names kept as in the database.
 
